@@ -791,6 +791,7 @@ When we look at this paper, we see that there are many studies in the field of S
 Although the English language dataset is used in most of these studies, many different languages, including Turkish, are used in a substantial part.
 The main operation of the system we want to do is to first make an emotion analysis from the voice and then develop a system that makes speech to text and makes emotion analysis from that text. Then, to combine these two different analyses and produce a result.
 
+
 ## References
 [1] Sucksmith, E., Allison, C., Baron-Cohen, S., Chakrabarti, B., & Hoekstra, R. A. Empathy and emotion recognition in people with autism, first-degree relatives, and controls. Neuropsychologia, 51(1), 98-105,2013
 [2]  L. Bosch, Emotions, speech and the asr framework, Speech Commun. 40 (2003) 213–225.
