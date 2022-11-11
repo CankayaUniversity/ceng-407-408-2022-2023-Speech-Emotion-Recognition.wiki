@@ -732,7 +732,7 @@ div.WordSection1
 -->
 </style>
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Normal Tablo";
@@ -748,7 +748,7 @@ div.WordSection1
 	font-size:11.0pt;
 	font-family:"Arial",sans-serif;
 	mso-ansi-language:#001F;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -779,43 +779,56 @@ Leila et al.   (2019) [19] | Berlin Emo DB | Angry, Disgust, Joy, Neutral Happy,
 
 </html>
 
-## Speech To Text - Audio Recognition
 
-	Neural networks [23] play a major role in the use and definition of human behaviour and movements in large areas such as artificial intelligence, machine learning, and deep learning. In this study, we will try to describe the behaviors coming from hostile environments with the information we get from neural networks. While studies on speech recognition are the most common in the world, studies on voice are less. In automatic speech, a sound wave is sent, and an inference is made about what language and how it is and converted into text. In this article, we will examine the study of text from a speech on a transcription neural network.
-Several suitable datasets are used to investigate the effects of neural networks on speech-to-text. The Mozilla Common Voice dataset [24] is made available to evaluate the effectiveness of attacks made in this article. In the study, randomly sent data (a) was used to find the wrong ones, while (b) was used to find the correct ones. In addition to this, another data set usage was presented to the project. In this dataset, the input waveform is converted to sound 50 times per second and gives the character probability distribution in this project. That means placing it at 50 characters per second. Thus, it is possible to convert short audio clips to text. In such an attack, it is effective even though it requires an average of 18dB distortion. Another dataset, it is concerned with finding the target expression of a random non-speech voice sample. In this study, there was no need to apply technical innovation, instead, only random sound waves were sent. The effectiveness of this sent sound wave was obtained by collecting five-second clips from classical music that does not contain any speech and target sentence parts in the common audio dataset. As a result of this study, it was observed that distortion up to a maximum of 20 dB occurred. In the last part of the study, data was obtained by providing silence. And no data set is used in this part. A hostile noise was added that caused the study not to write any type of text, and no results were obtained.
-The thread model was used as a model in the study. In this model, given a sound wave sample and target y, the goal is to generate another sound wave. Here, if the output completely overlaps with the target without typos, the result is successful. Models and parameters from previous studies are defined as white boxes. it is a kind of competitor threat model. The threats to later work are the black box.
-In the study, distortion metric is used to understand and solve a possible distortion. They measure distortion in decibels. It is intended that the disruption be minimal, and that people do not understand it.
-
-## Contributions
-When we look at this paper, we see that there are many studies in the field of Speech Emotion Recognition and each study ends their work with a different technique. We aim to design a system that determines 4 different emotional states: Angry, Happy, Sad, Neutral. While detecting these emotions, we are planning a system that extracts emotion analysis from the voices of the speaker. In previous studies, similar systems were designed, and the accuracy rates of these systems were calculated by techniques as k-NN, CNN, RF, XGB, and SVM, and an average of 60-65 percent successes was determined. In these studies, datasets such as Urdu Emotional Speech Dataset, RML Dataset, IEMOCAP or Text only were used as datasets. Although we plan to use 4 different situations as Angry, Happy, Sad, Neutral, different emotional analyses such as Fear, Disgust, Surprise, Joy was also included in these studies.
-Although the English language dataset is used in most of these studies, many different languages, including Turkish, are used in a substantial part.
-The main operation of the system we want to do is to first make an emotion analysis from the voice and then develop a system that makes speech to text and makes emotion analysis from that text. Then, to combine these two different analyses and produce a result.
 
 
 ## References
 [1] Sucksmith, E., Allison, C., Baron-Cohen, S., Chakrabarti, B., & Hoekstra, R. A. Empathy and emotion recognition in people with autism, first-degree relatives, and controls. Neuropsychologia, 51(1), 98-105,2013
+
 [2]  L. Bosch, Emotions, speech and the asr framework, Speech Commun. 40 (2003) 213–225.
+
 [3]  C. Busso, S. Lee, S. Narayanan, Analysis of emotionally salient aspects of fundamental frequency for emotion detection, IEEE Trans. Audio Speech Language Process. 17 (4) (2009) 582–596.
+
 [4]  R. Cowie, E. Douglas-Cowie, N. Tsapatsoulis, S. Kollias, W. Fellenz, J. Taylor, Emotion recognition in human–computer interaction, IEEE Signal Process. Mag. 18 (2001) 32–80.
+
 [5] C. Williams, K. Stevens, Vocal correlates of emotional states, Speech Evaluation in Psychiatry, Grune and Stratton, 1981, pp. 189–220.
+
 [6] T. Johnstone, K.R. Scherer, Vocal Communication of Emotion, second ed., Guilford, New York, 2000, pp. 226–235.
+
 [7]  R. Cowie, R.R. Cornelius, Describing the emotional states that are expressed in speech, Speech Commun. 40 (1–2) (2003) 5–32.
+
 [8] K.R. Scherer, Vocal affect expression. A review and a model for future research, Psychological Bull. 99 (2) (1986) 143–165 cited by (since 1996) 311.
+
 [9]  J.R. Davitz, The Communication of Emotional Meaning, McGraw-Hill, New York, 1964.
+
 [17] C. Gobl, A.N. Chasaide, The role of voice quality in communicating emotion, mood and attitude, Speech Commun. 40 (1–2) (2003) 189–212.
+
 [11] T. Nwe, S. Foo, L. De Silva, Speech emotion recognition using hidden Markov models, Speech Commun. 41 (2003) 603–623.
+
 [12] R. Banse, K. Scherer, Acoustic profiles in vocal emotion expression, J. Pers. Soc. Psychol. 70 (3) (1996) 614–636.
+
 [13]  L. Kaiser, Communication of affects by single vowels, Synthese 14 (4) (1962) 300–319.
+
 [14]  S. Bou-Ghazale, J. Hansen, A comparative study of traditional and newly proposed features for recognition of speech under stress, IEEE Trans. Speech Audio Process. 8 (4) (2000) 429–442.
+
 [15]  H. Teager, S. Teager, Evidence for nonlinear production mechanisms in the vocal tract, in: Speech Production and Speech Modelling, Nato Advanced Institute, vol. 55, 1990, pp. 241–261.
+
 [16] G. Zhou, J. Hansen, J. Kaiser, Nonlinear feature based classification of speech under stress, IEEE Trans. Speech Audio Process. 9 (3) (2001) 201–216.
+
 [17] Asghar, A., Sohaib, S., Iftikhar, S., Shafi, M., & Fatima, K. (2022). An Urdu speech corpus for emotion recognition. PeerJ Computer Science, 8, e954.
+
 [18] Aouani, H., & Ayed, Y. B. (2020). Speech emotion recognition with deep learning. Procedia Computer Science, 176, 251-260.
+
 [19] Kerkeni, L., Serrestou, Y., Mbarki, M., Raoof, K., Mahjoub, M. A., & Cleder, C. (2019). Automatic speech emotion recognition using machine learning. In Social media and machine learning. IntechOpen. 
+
 [20] Sahu, G. (2019). Multimodal speech emotion recognition and ambiguity resolution. arXiv preprint arXiv:1904.06022.
+
 [21] Sajjad, M., & Kwon, S. (2020). Clustering-based speech emotion recognition by incorporating learned features and deep BiLSTM. IEEE Access, 8, 79861-79875.
+
 [22] Harár, P., Burget, R., & Dutta, M. K. (2017, February). Speech emotion recognition with deep learning. In 2017 4th International conference on signal processing and integrated networks (SPIN) (pp. 137-140). IEEE.
+
 [23] A. Graves, S. Fernandez, F. Gomez, and J. Schmidhuber. Connection- ´ ist temporal classification: labelling unsegmented sequence data with recurrent neural networks. In Proceedings of the 23rd international conference on Machine learning, pages 369–376. ACM, 2006.
+
 [24] Mozilla. Project deepspeech. https://github.com/mozilla/DeepSpeech, 2017.
 
 
