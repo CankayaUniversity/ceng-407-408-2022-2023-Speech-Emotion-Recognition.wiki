@@ -4,12 +4,6 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 
 * [Dr. Ayşe Nurdan SARAN](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiAy%C5%9FeNurdanSARAN.html)
 
-<html>
-<body style="background-color:aquamarine;">
-   <h1>HTML Articles</h1>
-</body>
-</html>
-
 # Team Members
 * [Elif Aybüke Coşkun (201811018)](https://github.com/elfcskn) 
 * [Furkan Duran (201811027)](https://github.com/furkandduran)
