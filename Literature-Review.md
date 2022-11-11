@@ -687,7 +687,7 @@ href="file:///C:/Users/ELIF/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -730,7 +730,7 @@ href="file:///C:/Users/ELIF/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 
  /* Style Definitions */
