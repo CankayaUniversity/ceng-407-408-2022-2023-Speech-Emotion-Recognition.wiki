@@ -47,7 +47,7 @@ Clustering-Based Speech Emotion Recognition (2020) [21]. In this paper, this res
 
 Speech emotion recognition with deep convolutional neural networks [22]. In this pape, the IEMOCAP, EMO-DB, and RAVDEES databases were used in this paper. Afterward, we used an incremental approach to enhance classification accuracy by tweaking our baseline model. Unlike some earlier methods, none of the suggested models require translation to visual representations before working with raw audio data. Our best-performing model exceeds previous frameworks for RAVDESS and IEMOCAP, establishing a new state-of-the-art. It performs better than all prior efforts for the EMO-DB dataset, with the exception of one, and compares favorably with that one in terms of generality, simplicity, and application. Specifically, more precise, the suggested framework completes speaker-independent audio classification tasks with 71.61% for RAVDESS with 8 classes, 86.1% for EMO-DB with 535 samples in 7 classes, 95.71% for EMO-DB with 520 samples in 7 classes, and 64.3% for IEMOCAP with 4 classes. Table 1.1 shows the results of different datasets.
 
-
+### Table 1.1 Accuracy results for Related works
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
