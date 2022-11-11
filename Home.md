@@ -13,5 +13,6 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 * [İhsan Bardakcı (201717007)](https://github.com/ihsanbardakci)
 
 # Contents
-* [Project Work Plan_SER](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Literature-Review)
+* [Project Work Plan_SER](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Project-Work-Plan)
+
