@@ -1,5 +1,5 @@
 Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
-<img src="url" alt="alternatetext">
+
 # Advisor
 
 * [Dr. Ayşe Nurdan SARAN](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiAy%C5%9FeNurdanSARAN.html)
@@ -10,7 +10,7 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 * [Şima Kayısı (201811043)](https://github.com/simakyss)
 * [Abdullah Özder (202011410)](https://github.com/abdullahberkeozder)
 * [İhsan Bardakcı (201717007)](https://github.com/ihsanbardakci)
-
+<img src="url" alt="alternatetext">
 # Contents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Literature-Review)
 * [Project Work Plan_SER](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Project-Work-Plan)
