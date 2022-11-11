@@ -27,10 +27,10 @@ Experiments on humans have proven that the quality of a voice plays an important
 (3) phrase, phoneme, word and feature boundaries
 (4) temporal structures
 
-## Spectral-Based Speech Features
+### Spectral-Based Speech Features
 Spectral features are often chosen as a short-term representation for the speech signal. It is accepted that the emotional orientation of a sound has an effect on the distribution of spectral energy throughout the speech frequency range.[11] For example, it has been proven by studies that expressions containing happiness have high energy in the high frequency range, and expressions containing sadness have low energy in the same range.[12,13]
 
-Nonlinear TEO-Based Features
+### Nonlinear TEO-Based Features
 According to studies by Teager, speech is produced by the non-linear airflow in the sound system.In stressful conditions, the air flow in the system is affected by the muscle tension of the person producing the sound. For this reason, non-linear speech features are required to perceive the emotion in the voice. It has been observed that the fundamental frequency changes under stressful conditions, as is the distribution of harmonics over the critical bands.[14,15] It has been verified that the TEO of the multiple frequency signal reflects not only the individual frequency but also the interaction between them.[16] Relying on this validation, TEO-based features can be used to find stress in speech.
 
 ## ML, DNN and Dataset
