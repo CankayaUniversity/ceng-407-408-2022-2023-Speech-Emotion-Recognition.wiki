@@ -848,6 +848,8 @@ The main operation of the system we want to do is to first make an emotion analy
 
 
 
+
+PDF
 [Literature Review.pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/files/9991097/Literature.Review.pdf)
 
 
