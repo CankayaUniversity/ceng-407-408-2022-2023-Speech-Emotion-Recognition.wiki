@@ -12,7 +12,7 @@ Education, automobile, security, communication, health can be given as examples 
 Feature extraction plays a crucial role in the speech recognition process and extracting valuable data from sample speech has been a crucial part of research for many years. Feature extraction helps distinguish one speech from another. It converts the raw speech signal into a dense but effective representation that is more stable than the original, from which it is possible to reconstruct it from the original signal.
 Speech features can be grouped into 4 main categories. These are: continuous features, qualitative features, spectral features, and TEO (Teager energy operator)-based features. This section will examine the pros and cons of each category. In addition, speech emotion recognition can be performed by combining features belonging to different categories for speech signal. The following figure shows examples of properties for each category.
 
-_### Continuous Speech Features_
+## Continuous Speech Features
 Most researchers believe that continuous features such as pitch and energy's express most of the emotion in the voice.[2,3,4] According to studies by Williams and Stevens [5], low activation versus high activation affects overall energy, and energy distribution affects the duration of the pause frequency. This result has been confirmed by other studies.[6,7] Acoustic connections related to continuous sound are given below.
 (1) pitch-related features
 (2) formants features
@@ -20,17 +20,17 @@ Most researchers believe that continuous features such as pitch and energy's exp
 (4) timing features
 (5) articulation features
 
-_### Voice Quality Features_
+## Voice Quality Features
 Experiments on humans have proven that the quality of a voice plays an important role in conveying emotion. [4,8,9,10] The sound quality seems to complement fully developed emotions in the most regular way, that is, it can lead people to action. [4] Acoustic correlations for sound quality are given below.
 (1) voice level: signal amplitude, energy and duration have been shown to be reliable measures of voice level;
 (2) voice pitch;
 (3) phrase, phoneme, word and feature boundaries
 (4) temporal structures
 
-_### Spectral-Based Speech Features_
+## Spectral-Based Speech Features
 Spectral features are often chosen as a short-term representation for the speech signal. It is accepted that the emotional orientation of a sound has an effect on the distribution of spectral energy throughout the speech frequency range.[11] For example, it has been proven by studies that expressions containing happiness have high energy in the high frequency range, and expressions containing sadness have low energy in the same range.[12,13]
 
-_### Nonlinear TEO-Based Features_
+Nonlinear TEO-Based Features
 According to studies by Teager, speech is produced by the non-linear airflow in the sound system.In stressful conditions, the air flow in the system is affected by the muscle tension of the person producing the sound. For this reason, non-linear speech features are required to perceive the emotion in the voice. It has been observed that the fundamental frequency changes under stressful conditions, as is the distribution of harmonics over the critical bands.[14,15] It has been verified that the TEO of the multiple frequency signal reflects not only the individual frequency but also the interaction between them.[16] Relying on this validation, TEO-based features can be used to find stress in speech.
 
 ## ML, DNN and Dataset
