@@ -24,7 +24,7 @@ Table of Contents
 
 2.1 Product Perspective	5
 
-[2.1.1. Development Methodology](https://docs.google.com/document/d/1GuhytM1ZT-UqRPhJ-aEGRcy-6Y2Z9Gr4/edit#heading=h.2s8eyo1)
+2.1.1. Development Methodology (https://docs.google.com/document/d/1GuhytM1ZT-UqRPhJ-aEGRcy-6Y2Z9Gr4/edit#heading=h.2s8eyo1)
 
 2.1.2. Product Features	[5](https://docs.google.com/document/d/1GuhytM1ZT-UqRPhJ-aEGRcy-6Y2Z9Gr4/edit#heading=h.2s8eyo1)
 
