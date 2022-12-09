@@ -8,7 +8,7 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif  Aybüke Coşkun - 2
 
 
 Table of Contents   
-1. INTRODUCTION	3
+  1. INTRODUCTION	3
 
 1.1 Purpose	3
 
@@ -20,7 +20,7 @@ Table of Contents
 
 1.5 Overview of the Document	4
 
-2. OVERALL DESCRIPTION	5
+  2. OVERALL DESCRIPTION	5
 
 2.1 Product Perspective	5
 
@@ -32,9 +32,9 @@ Table of Contents
 
 2.2.1. Participants	7
 
-
 2.2.2. Admin	7
-3. REQUIREMENTS SPECIFICATION	7
+
+  3. REQUIREMENTS SPECIFICATION	7
 
 3.1 External Interface Requirements	7
 
@@ -72,7 +72,7 @@ Table of Contents
 
 3.5 Safety Requirement	15
 
-4. REFERENCES	15
+  4. REFERENCES	15
 
 
 
