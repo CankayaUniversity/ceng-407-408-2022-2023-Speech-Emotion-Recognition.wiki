@@ -458,7 +458,7 @@ href="file:///C:\Users\Casper\AppData\Local\Temp\msohtmlclip1\01\clip_colorschem
   <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -518,9 +518,9 @@ href="file:///C:\Users\Casper\AppData\Local\Temp\msohtmlclip1\01\clip_colorschem
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Normal Tablo";
@@ -542,7 +542,7 @@ div.WordSection1
 	font-size:12.0pt;
 	font-family:"Times New Roman","serif";
 	mso-ansi-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
