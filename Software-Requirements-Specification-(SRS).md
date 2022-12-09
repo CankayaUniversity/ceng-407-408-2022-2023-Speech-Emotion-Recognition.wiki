@@ -635,9 +635,7 @@ Here\'s what the user can do with interface:
 
 \- Files can be added externally (voice or text)
 
-![](./media/image3.png){width="3.3750590551181103in"
-height="1.9088451443569554in"}
-
+![image](https://user-images.githubusercontent.com/116352884/206783260-cadd86a3-700e-4ba7-b54c-b0282dcccbf9.png)
 \- Can provide contact details.
 
 ![](./media/image8.png){width="3.0025in" height="1.7283464566929134in"}
