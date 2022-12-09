@@ -1,14 +1,9 @@
-ÇANKAYA UNIVERSITY
+                                                        ÇANKAYA UNIVERSITY  
+                                                Software Requirements Specification  
 
-> Software Requirements
+                                                     Speech Emotion Recognition
+Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 201811018 , Şima Kayısı - 201811043, İhsan Bardakcı - 201717007
 
-Specification
-
-> PROJECT NAME
->
-> **Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke
-> Coşkun - 201811018 , Şima Kayısı - 201811043, İhsan Bardakcı -
-> 201717007**
 >
 > **Table of Contents**
 
