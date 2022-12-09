@@ -637,13 +637,11 @@ Here\'s what the user can do with interface:
 
 ![image](https://user-images.githubusercontent.com/116352884/206783260-cadd86a3-700e-4ba7-b54c-b0282dcccbf9.png)
 \- Can provide contact details.
-
-![](./media/image8.png){width="3.0025in" height="1.7283464566929134in"}
+![image](https://user-images.githubusercontent.com/116352884/206783454-e11549e4-59d9-477d-a8c7-3861d88fd35c.png)
 
 -Can only manually write the text he wants to find his emotion.
 
-> ![](./media/image5.png){width="3.0371522309711287in"
-> height="1.7291666666666667in"}
+![image](https://user-images.githubusercontent.com/116352884/206783498-60b9a3d1-ed4c-4478-8ccc-7e37bfafd270.png)
 
 ### Hardware interfaces 
 
@@ -680,8 +678,7 @@ Internet connection required to run this software.
 
 **Use Case Diagram:**
 
-![](./media/image7.png){width="3.1496062992125986in"
-height="3.937007874015748in"}
+![image](https://user-images.githubusercontent.com/116352884/206783545-a25145ac-31b6-416a-966d-f2a725a5b340.png)
 
 **Description:**
 
@@ -714,8 +711,7 @@ This screen contains frequently asked questions.
 
 **Use Case Diagram:**
 
-![](./media/image1.png){width="2.940944881889764in"
-height="3.543307086614173in"}
+![image](https://user-images.githubusercontent.com/116352884/206783574-b4e9bc83-c689-4914-a426-14351dc923e7.png)
 
 **Description:**
 
@@ -745,8 +741,7 @@ verification is not achieved, the entry is repeated.
 
 **Use Case Diagram:**
 
-![](./media/image2.png){width="3.3464566929133857in"
-height="3.937007874015748in"}
+![image](https://user-images.githubusercontent.com/116352884/206783605-645ca007-65fa-443e-9b61-bb13521a1b4b.png)
 
 **Description:**
 
@@ -778,8 +773,7 @@ button to see the results.
 
 **Use Case Diagram:**
 
-![](./media/image4.png){width="3.425196850393701in"
-height="3.937007874015748in"}
+![image](https://user-images.githubusercontent.com/116352884/206783641-83d909f6-9a60-49e0-996c-676474d83010.png)
 
 **Description:**
 
@@ -805,8 +799,7 @@ see the results.
 
 **Use Case Diagram:**
 
-![](./media/image6.png){width="3.3464566929133857in"
-height="3.937007874015748in"}
+![image](https://user-images.githubusercontent.com/116352884/206783667-420fda43-f222-449e-977c-b9361f792a3e.png)
 
 **Description:**
 
