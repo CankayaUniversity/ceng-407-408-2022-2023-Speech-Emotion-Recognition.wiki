@@ -819,61 +819,45 @@ button to see the results of the uploaded audio or text file.
 
 ## Performance Requirement 
 
-> Since the Speech Emotion Recognition System does not require
-> high-performance hardware, a strong internet connection will be
-> sufficient. In addition, a personal computer suitable for daily use
-> will be sufficient.
+Since the Speech Emotion Recognition System does not require high-performance hardware, a strong internet connection will be sufficient. In addition, a personal computer suitable for daily use will be sufficient.
 
 4.  ## Software System attributes 
 
     1.  ### Availability 
 
--   The system will work on Windows-based and Android-based operating
-    > systems.
+-   The system will work on Windows-based and Android-based operating  systems.
 
     1.  ### Ease of Use 
 
 ```{=html}
-<!-- -->
+
 ```
--   This system is being created as a user-oriented project. It should
-    > be simple for the user to use. This simplicity should be the same
-    > for the first user and should be the same for the frequent user.
-    > The interface we have created will be simple, user-friendly and
-    > understandable as a result.
+-   This system is being created as a user-oriented project. It should be simple for the user to use. This simplicity should be the same for the first user and should be the same for the frequent user. The interface we have created will be simple, user-friendly and understandable as a result.
 
     1.  ### Reliability
 
--   The reliability of the System depends on the sound quality or the
-    > accuracy of the text to be analyzed.
+-   The reliability of the System depends on the sound quality or the accuracy of the text to be analyzed.
 
--   The data provided by the user will be used to compare with the
-    > result and to measure the reliability.
+-   The data provided by the user will be used to compare with the result and to measure the reliability.
 
--   If enough data are collected, the most recent machine learning
-    > algorithms should be able to reliably utilize the user\'s data.
+-   If enough data are collected, the most recent machine learning algorithms should be able to reliably utilize the user\'s data.
 
     1.  ### Maintainability 
 
 ```{=html}
-<!-- -->
-```
--   The administrator will review and update the training and testing
-    > files throughout the period of three months.
 
--   The maintenance period is not a matter because the reliable version
-    > is always run on the server which allows users to access past
-    > summarization.
+```
+-   The administrator will review and update the training and testing files throughout the period of three months.
+
+-   The maintenance period is not a matter because the reliable version is always run on the server which allows users to access past summarization.
 
     1.  ### Security 
 
->  Since no data is acquired and saved from the run time, there is no
+> Since no data is acquired and saved from the run time, there is no
 > adaptability requirement.
 
 ### Scalability 
-
- Since only one participant uses the system at a time, there is no
-scalability requirement.
+>Since only one participant uses the system at a time, there is no scalability requirement.
 
 ## Safety Requirement 
 
