@@ -829,9 +829,6 @@ Since the Speech Emotion Recognition System does not require high-performance ha
 
     1.  ### Ease of Use 
 
-```{=html}
-
-```
 -   This system is being created as a user-oriented project. It should be simple for the user to use. This simplicity should be the same for the first user and should be the same for the frequent user. The interface we have created will be simple, user-friendly and understandable as a result.
 
     1.  ### Reliability
@@ -844,9 +841,6 @@ Since the Speech Emotion Recognition System does not require high-performance ha
 
     1.  ### Maintainability 
 
-```{=html}
-
-```
 -   The administrator will review and update the training and testing files throughout the period of three months.
 
 -   The maintenance period is not a matter because the reliable version is always run on the server which allows users to access past summarization.
