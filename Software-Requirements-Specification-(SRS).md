@@ -7,72 +7,72 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 >
 > **Table of Contents**
 
-[1. INTRODUCTION](#introduction) **3**
+[1. INTRODUCTION](#introduction) 
 
-> [1.1 Purpose](#purpose) 3
+> [1.1 Purpose](#purpose) 
 >
-> [1.2 Scope of Project](#scope-of-project) 3
+> [1.2 Scope of Project](#scope-of-project) 
 >
-> [1.3 Glossary](#glossary) 4
+> [1.3 Glossary](#glossary) 
 >
-> [1.4 References](#references) 4
+> [1.4 References](#references) 
 >
-> [1.5 Overview of the Document](#overview-of-the-document) 4
+> [1.5 Overview of the Document](#overview-of-the-document) 
 
-[2. OVERALL DESCRIPTION](#overall-description) **5**
+[2. OVERALL DESCRIPTION](#overall-description)
 
-> [2.1 Product Perspective](#product-perspective) 5
+> [2.1 Product Perspective](#product-perspective) 
 >
 > [2.1.1. Development Methodology](#development-methodology)
 >
-> 2.1.2. Product Features 5
+> 2.1.2. Product Features 
 >
-> [2.2 User Characteristic](#user-characteristic) 7
+> [2.2 User Characteristic](#user-characteristic) 
 >
-> [2.2.1. Participants](#participants) 7
+> [2.2.1. Participants](#participants) 
 >
-> [2.2.2. Admin](#admin) 7
+> [2.2.2. Admin](#admin) 
 
-[3. REQUIREMENTS SPECIFICATION](#requirements-specification) **7**
+[3. REQUIREMENTS SPECIFICATION](#requirements-specification) 
 
 > [3.1 External Interface
-> Requirements](#external-interface-requirements) 7
+> Requirements](#external-interface-requirements) 
 >
-> [3.1.1. User interfaces](#user-interfaces) 7
+> [3.1.1. User interfaces](#user-interfaces) 
 >
-> [3.1.2. Hardware interfaces](#hardware-interfaces) 7
+> [3.1.2. Hardware interfaces](#hardware-interfaces) 
 >
-> [3.1.3. Software interfaces](#software-interfaces) 7
+> [3.1.3. Software interfaces](#software-interfaces) 
 >
-> [3.1.4. Communications interfaces](#communications-interfaces) 7
+> [3.1.4. Communications interfaces](#communications-interfaces) 
 >
-> [3.2 Functional Requirements](#functional-requirements) 8
+> [3.2 Functional Requirements](#functional-requirements) 
 >
-> [3.2.1.](#home-page-use-case) 8
+> [3.2.1.](#home-page-use-case) 
 >
-> [3.2.2.](#_heading=h.4i7ojhp) 9
+> [3.2.2.](#_heading=h.4i7ojhp) 
 >
-> [3.2.3.](#_heading=h.2xcytpi) 10
+> [3.2.3.](#_heading=h.2xcytpi) 
 >
-> [3.2.4.](#_heading=h.1ci93xb) 11
+> [3.2.4.](#_heading=h.1ci93xb) 
 >
-> [3.3 Performance Requirement](#performance-requirement) 14
+> [3.3 Performance Requirement](#performance-requirement) 
 >
-> [3.4 Software System attributes](#software-system-attributes) 14
+> [3.4 Software System attributes](#software-system-attributes) 
 >
-> [3.4.1. Portability](#availability) 14
+> [3.4.1. Portability](#availability) 
 >
-> [3.4.2. Performance](#ease-of-use) 14
+> [3.4.2. Performance](#ease-of-use) 
 >
-> [3.4.3. Usability](#maintainability) 14
+> [3.4.3. Usability](#maintainability) 
 >
-> [3.4.4. Adaptability](#security) 14
+> [3.4.4. Adaptability](#security) 
 >
-> [3.4.5. Scalability](#scalability) 15
+> [3.4.5. Scalability](#scalability) 
 >
-> [3.5 Safety Requirement](#safety-requirement) 15
+> [3.5 Safety Requirement](#safety-requirement) 
 
-[4. REFERENCES](#references-1) **15**
+[4. REFERENCES](#references-1) 
 
 1.  # INTRODUCTION 
 
