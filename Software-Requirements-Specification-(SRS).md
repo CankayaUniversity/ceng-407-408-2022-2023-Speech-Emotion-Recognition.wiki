@@ -1,7 +1,7 @@
 ### Software Requirements Specification
-##                                                              ÇANKAYA UNIVERSITY  
-#                                                             Software Requirements  
-#                                                                Specification  
+                                                              ÇANKAYA UNIVERSITY  
+                                                             Software Requirements  
+                                                                Specification  
  
 ###                                                        Speech Emotion Recognition
   
