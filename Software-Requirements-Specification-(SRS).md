@@ -636,7 +636,9 @@ Here\'s what the user can do with interface:
 \- Files can be added externally (voice or text)
 
 ![image](https://user-images.githubusercontent.com/116352884/206783260-cadd86a3-700e-4ba7-b54c-b0282dcccbf9.png)
+
 \- Can provide contact details.
+
 ![image](https://user-images.githubusercontent.com/116352884/206783454-e11549e4-59d9-477d-a8c7-3861d88fd35c.png)
 
 -Can only manually write the text he wants to find his emotion.
