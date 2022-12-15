@@ -48,13 +48,13 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 >
 > [3.2 Functional Requirements](#functional-requirements) 
 >
-> [3.2.1.](#home-page-use-case) 
+> [3.2.1.](#Home-Page-Use-Case) 
 >
-> [3.2.2.](#_heading=h.4i7ojhp) 
+> [3.2.2.](#Log-In-Page-Use-Case) 
 >
-> [3.2.3.](#_heading=h.2xcytpi) 
+> [3.2.3.](#Speech-Page-Use-Case) 
 >
-> [3.2.4.](#_heading=h.1ci93xb) 
+> [3.2.4.](#Text-Page-Use-Case) 
 >
 > [3.3 Performance Requirement](#performance-requirement) 
 >
