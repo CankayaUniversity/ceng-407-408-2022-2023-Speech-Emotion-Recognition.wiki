@@ -122,26 +122,25 @@ and the uploaded text will be the mood analysis from the words used.
 
 ## Glossary 
 
-+--------------------------+-------------------------------------------+
-| > **Term**               | > **Definition**                          |
-+==========================+===========================================+
-| SER                      | The main project is an abbreviation of    |
-|                          | the name Speech Emotion Recognition       |
-+--------------------------+-------------------------------------------+
-| User                     | People who want to use application        |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
-|                          |                                           |
-+--------------------------+-------------------------------------------+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-70040b70-7fff-c779-9657-f6aaf4bc2d5e"><div dir="ltr" style="margin-left:19.25pt;" align="left">
+
+Term | Definition
+-- | --
+SER | The main project is an abbreviation of the name Speech Emotion Recognition
+User | People who want to use application
+  |  
+  |  
+  |  
+  |  
+  |  
+  |  
+
+</div><span style="font-size:11pt;font-family:Calibri,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span></b><!--EndFragment-->
+</body>
+</html>
+
 
 ## Overview of Document 
 
