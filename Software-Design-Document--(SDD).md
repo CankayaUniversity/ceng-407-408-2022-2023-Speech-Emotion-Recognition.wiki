@@ -93,14 +93,13 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 The purpose of this Software Design Document (SDD) is explaining the
 system which is called audio-visual emotional recognition. This
 system\'s goal to provide recognition of emotions from speech and text.
-
-> We define the SER system as a collection of methodologies that process
-> and classify speech signals to detect embedded emotions. Such systems
-> can be used in speech analytics with interactive visitor agents, as
-> well as in a variety of operational areas. In this study, we try to
-> determine the underlying emotions(happy, sad, angry..) of recorded
-> speech by examining the acoustic properties of the auditory data of
-> the recordings.
+We define the SER system as a collection of methodologies that process
+and classify speech signals to detect embedded emotions. Such systems
+can be used in speech analytics with interactive visitor agents, as
+well as in a variety of operational areas. In this study, we try to
+determine the underlying emotions(happy, sad, angry..) of recorded
+speech by examining the acoustic properties of the auditory data of
+the recordings.
 
 ## Scope 
 
