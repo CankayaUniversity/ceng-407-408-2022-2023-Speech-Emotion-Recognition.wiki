@@ -171,7 +171,7 @@ fields.
 >
 2.  # DESIGN OVERVIEW
 
-     ## Description of Problem 
+  ## Description of Problem 
 
 One problem with speech emotion recognition is that it can be difficult
 to accurately perceive and identify emotions in speech because of the
