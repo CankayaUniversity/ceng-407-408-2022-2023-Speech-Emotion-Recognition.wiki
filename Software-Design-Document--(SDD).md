@@ -485,7 +485,7 @@ from that article.
 
 ### **Exit Design** 
 
-> The exit header is used to log off and log out of the software.
+The exit header is used to log off and log out of the software.
 
 # DETECTION
 
