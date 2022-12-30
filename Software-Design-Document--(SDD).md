@@ -90,10 +90,11 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 
     1.  ## Purpose 
 
->The purpose of this Software Design Document (SDD) is explaining the
+The purpose of this Software Design Document (SDD) is explaining the
 system which is called audio-visual emotional recognition. This
 system\'s goal to provide recognition of emotions from speech and text.
-> We define the SER system as a collection of methodologies that process
+
+We define the SER system as a collection of methodologies that process
 and classify speech signals to detect embedded emotions. Such systems
 can be used in speech analytics with interactive visitor agents, as
 well as in a variety of operational areas. In this study, we try to
@@ -103,15 +104,18 @@ the recordings.
 
 ## Scope 
 
-> Emotions are an integral part of human behavior and an inherited
+Emotions are an integral part of human behavior and an inherited
 characteristic of all modes of communication.
-> We thought of your experience reading detecting different emotions
+
+We thought of your experience reading detecting different emotions
 which makes us more rational and understanding. However, while
 machines can easily understand text, audio, or video information, they
 are still far behind in accessing the depth of content.
-> Additionally, voice sentiment analysis has many applications in
+
+Additionally, voice sentiment analysis has many applications in
 various fields such as healthcare, banking, defense, call center and IT.
-> In this project, user will make the upload as a voice or text file or
+
+In this project, user will make the upload as a voice or text file or
 by taking a voice recording directly with the microphone, and the
 uploaded audio file and the recording will be the mood in the voice,
 and the uploaded text will be the mood analysis from the words used.
