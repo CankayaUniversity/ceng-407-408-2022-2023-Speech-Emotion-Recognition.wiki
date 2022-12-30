@@ -86,9 +86,9 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 * Figure 9 A Fellow Soldier Getting Shot Scene of Battlefield
 > Environment Figure 10 Wounded Soldier Scene of Battlefield Environment
 
-1.  # INTRODUCTION 
+# 1. INTRODUCTION 
 
-    1.  ## Purpose 
+## 1.1 Purpose 
 
 The purpose of this Software Design Document (SDD) is explaining the
 system which is called audio-visual emotional recognition. This
@@ -102,7 +102,7 @@ determine the underlying emotions(happy, sad, angry..) of recorded
 speech by examining the acoustic properties of the auditory data of
 the recordings.
 
-## Scope 
+## 1.2 Scope 
 
 Emotions are an integral part of human behavior and an inherited
 characteristic of all modes of communication.
@@ -120,7 +120,7 @@ by taking a voice recording directly with the microphone, and the
 uploaded audio file and the recording will be the mood in the voice,
 and the uploaded text will be the mood analysis from the words used.
 
-## Glossary 
+## 1.3 Glossary 
 
 <html>
 <body>
@@ -142,7 +142,7 @@ User | People who want to use application
 </html>
 
 
-## Overview of Document 
+## 1.4 Overview of Document 
 
 The remaining chapters and their contents are listed below.
 
@@ -160,7 +160,7 @@ cases in the SRS document.
 Section 4 is about the environment. This section showed a sample frame
 of the environment from the prototype to illustrate the scenario.
 
-## Motivation 
+## 1.5 Motivation 
 
 We are a group of final-year students of computer engineering
 department. As a group, we chose the project of making mood analysis
