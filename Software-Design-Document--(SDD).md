@@ -262,7 +262,7 @@ create quality products in scheduled time
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
 
-![WorkPlan_SER](blob:https://web.whatsapp.com/29d162a3-d9b6-45fb-94ad-65b2226dd9cd)
+![WorkPlan_SER](https://user-images.githubusercontent.com/116352884/201317980-96511928-0c5d-4997-bf0e-8de041dd8ee4.png)
 
 > *Figure 1 Project Work Plan*
 
@@ -306,185 +306,182 @@ website.
 1.  User must register if s/he doesn't have an account.
 
 2.  User shall login to the system by entering his/her username and
-    > password.
+    password.
 
 3.  The user can see the results of the files uploaded to the system in
-    > the My Account section.
+    the My Account section.
 
 4.  User can exit from the system by selecting exit button.
 
-> **Exception:** Database connection may be failed.
+**Exception:** Database connection may be failed.
 >
-> **Post Conditions:** None
+**Post Conditions:** None
 >
-> **Priority:** Low
+**Priority:** Low
 
 ### **Main Page** 
 
-> **Summary:** On the main page, the user can choose between the audio
-> file loading screen or the page to enter text.
+**Summary:** On the main page, the user can choose between the audio
+file loading screen or the page to enter text.
 >
-> **Actor:** User
+**Actor:** User
 >
-> **Precondition:** User must be logged in.
+**Precondition:** User must be logged in.
 >
-> **Basic Sequence:**
+**Basic Sequence:**
 
 1.  The user can choose what he wants from the \"Speech\" or \"Text\"
-    > section on the main page.
+    section on the main page.
 
 2.  The user is directed to the relevant page according to the selection
-    > he has chosen.
+    he has chosen.
 
 3.  User can exit from the system by selecting the exit button.
 
-> **Exception:** None
+**Exception:** None
 >
-> **Post Conditions:** None
+**Post Conditions:** None
 >
 > **Priority:** Medium
 
 ### **Speech Page** 
 
-> **Summary:** User should upload the audio file that he wants to
+**Summary:** User should upload the audio file that he wants to
 > analyze to the system.
 >
-> **Actor:** User
+**Actor:** User
 >
-> **Precondition:** User must be logged in and select \"Speech\" from
-> the main page.
+**Precondition:** User must be logged in and select \"Speech\" from
+the main page.
 >
-> **Basic Sequence:**
+**Basic Sequence:**
 
 1.  The user must upload the desired file to the system by dragging it
-    > from the \"File Upload\" section or selecting it from his own
-    > computer.
+    from the \"File Upload\" section or selecting it from his own
+    computer.
 
 2.  After the installation to the system is finished, he should press
-    > the \"Submit\" button.
+    the \"Submit\" button.
 
 3.  If he has uploaded a wrong file, he should delete the uploaded file
-    > by pressing the trash icon.
+    by pressing the trash icon.
 
 4.  After pressing the \"Submit\" button, the system will redirect to
-    > the \"Result\" page.
+    the \"Result\" page.
 
-> **Exception:** Database connection can be failed.
+**Exception:** Database connection can be failed.
 >
-> **Post Conditions:** After the file is uploaded and submitted, the
-> system should process this file.
+**Post Conditions:** After the file is uploaded and submitted, the
+system should process this file.
 >
-> **Priority:** High
+**Priority:** High
 
 ### **Text Page** 
 
-> **Summary:** The user should write the text that he wants to analyze
-> into the system.
+**Summary:** The user should write the text that he wants to analyze
+into the system.
 >
-> **Actor:** User
+**Actor:** User
 >
-> **Precondition:** User must be logged in and select \"Text\" from the
-> main page.
+**Precondition:** User must be logged in and select \"Text\" from the
+main page.
 >
-> **Basic Sequence:**
+**Basic Sequence:**
 
 1.  The user should write the text that he wants to write in the
-    > relevant part of the \"Text\" page.
+    relevant part of the \"Text\" page.
 
 2.  After the writing process is finished, he should press the
-    > \"Submit\" button.
+    \"Submit\" button.
 
 3.  After pressing the \"Submit\" button, the system will redirect to
-    > the \"Result\" page
+    the \"Result\" page
 
-> **Exception:** Database connection can be failed.
+**Exception:** Database connection can be failed.
 >
-> **Post Conditions:** After the text is written, the system must
-> process it.
+**Post Conditions:** After the text is written, the system must
+process it.
 >
-> **Priority:** High
+**Priority:** High
 
 ### **Result Page** 
 
-> **Summary:** The user will see the result of the text he has written
-> on this page or the result of the audio file he has uploaded.
+**Summary:** The user will see the result of the text he has written
+on this page or the result of the audio file he has uploaded.
 >
-> **Actor:** User, System
+**Actor:** User, System
 >
-> **Precondition:** The user must be logged in and have written the text
-> that he wants to be processed from the \"Text\" section or uploaded
-> the file that he wants to be processed from the \"Speech\" section.
+**Precondition:** The user must be logged in and have written the text
+that he wants to be processed from the \"Text\" section or uploaded
+the file that he wants to be processed from the \"Speech\" section.
 >
-> **Basic Sequence:**
+**Basic Sequence:**
 
 1.  The user should make a choice according to which type he wants to
-    > progress on this page.
+    progress on this page.
 
 2.  After completing his selection, he should press the \"Evaluate\"
-    > button.
+    button.
 
 3.  After pressing the \"Evaluate\" button, the system will process this
-    > file and generate a result.
+    file and generate a result.
 
 4.  This result will be displayed to the user on the page with emojis.
 
-> **Exception:** Database connection can be failed.
+**Exception:** Database connection can be failed.
 >
-> **Post Conditions:** None
+**Post Conditions:** None
 >
-> **Priority:** High
+**Priority:** High
 
 ## Activity Diagram 
 
-> ![](./media/image5.png){width="4.22951334208224in"
-> height="8.822916666666666in"}
+![activity](https://user-images.githubusercontent.com/116352884/210103459-d35cb9c6-828a-42da-b410-dae8384d00a5.png)
 >
-> *Figure 3 Activity Diagram of SER*
+### **Figure 3 Activity Diagram of SER*
 >
-> *Figure 3* shows how the SER works as an activity diagram. The user
-> will be able to use the SER system by following a simple way. First of
-> all, the user must be logged in. After logging in, the user must
-> decide whether he wants to do sentiment analysis with Text or Voice.
-> After making this decision, the user should either upload an audio
-> file or enter text by following the relevant section. After completing
-> this process, he should go to the result page and evaluate the part he
-> chose. After this process, the sound analysis will be completed and
-> the result will be displayed.
+*Figure 3* shows how the SER works as an activity diagram. The user
+will be able to use the SER system by following a simple way. First of
+all, the user must be logged in. After logging in, the user must
+decide whether he wants to do sentiment analysis with Text or Voice.
+After making this decision, the user should either upload an audio
+file or enter text by following the relevant section. After completing
+this process, he should go to the result page and evaluate the part he
+chose. After this process, the sound analysis will be completed and
+the result will be displayed.
 
 # USE CASE REALIZATIONS 
 
 #  
-
-![](./media/image2.png){width="6.853827646544182in"
-height="5.180555555555555in"}
+![usecase](https://user-images.githubusercontent.com/116352884/210103630-743b6d66-8772-4ba6-933f-304631b1965e.png)
 
 *Figure 4 Project Components of Speech Emotion Recognition*
 
 ## Brief Description of *Figure 4* 
 
-> Speech Emotion Recognition Project Components are shown in Figure 4.
-> All designed systems of the speech Emotion Recognition project are
-> shown in the block diagram in the figure. The system has 3
-> subcomponents, 1 of which has its subcomponent.
+Speech Emotion Recognition Project Components are shown in Figure 4.
+All designed systems of the speech Emotion Recognition project are
+shown in the block diagram in the figure. The system has 3
+subcomponents, 1 of which has its subcomponent.
 
 ### **Frequently Asked Questions** **Design** 
 
-> Frequently Asked Questions (FAQ) are designed to contain information
-> about the software and the Main Menu. Here are tips on how to use the
-> software. In addition, information such as on which metrics it was
-> resolved and approximately what accuracy value was found are also
-> included.
+Frequently Asked Questions (FAQ) are designed to contain information
+about the software and the Main Menu. Here are tips on how to use the
+software. In addition, information such as on which metrics it was
+resolved and approximately what accuracy value was found are also
+included.
 
 ### **Main Menu Design**
 
-> The Main Menu is designed to allow users to easily use the developed
-> Speech Emotion Recognition software. The GUI consists of three main
-> heads. These headings are Main Menu, Frequently Asked Questions and
-> Exit. There are 2 subtitles in the Main Menu. These subheadings are
-> Sign Up and Sign In. The user can register to the system, then log in
-> and use it. Users can upload an audio file and learn emotions from
-> this file. The user can also write an article and learn the emotion
-> from that article.
+The Main Menu is designed to allow users to easily use the developed
+Speech Emotion Recognition software. The GUI consists of three main
+heads. These headings are Main Menu, Frequently Asked Questions and
+Exit. There are 2 subtitles in the Main Menu. These subheadings are
+Sign Up and Sign In. The user can register to the system, then log in
+and use it. Users can upload an audio file and learn emotions from
+this file. The user can also write an article and learn the emotion
+from that article.
 
 ### **Exit Design** 
 
@@ -492,24 +489,23 @@ height="5.180555555555555in"}
 
 # DETECTION
 
-> ![](./media/image3.png){width="6.853827646544182in"
-> height="2.5555555555555554in"}
+![detec](https://user-images.githubusercontent.com/116352884/210103739-cf0706b3-0ef0-446c-aebf-dd79c793eb95.png)
 
 *Figure 5 Project System Overview*
 
-> In this project, the technique of receiving and processing voice data
-> as input and emotion recognition with voice + text was used to create
-> Speech Emotion Recognition.
+In this project, the technique of receiving and processing voice data
+as input and emotion recognition with voice + text was used to create
+Speech Emotion Recognition.
 >
-> First, the input audio data is transferred to the database, as shown
-> in \"Figure 5\". After the transfer to the database is completed, the
-> data is taken as input by the algorithm. At this stage, sound and text
-> are processed with separate features and extractions. In the next
-> step, the data obtained from both speech and text are subjected to
-> feature extraction. The features obtained as a result of this process
-> are given to the Machine Learning algorithm. In the last stage, the
-> data coming to the classification algorithm shows the emotion
-> according to the happy, neutral, sad, angry and fear emotions.
+First, the input audio data is transferred to the database, as shown
+in \"Figure 5\". After the transfer to the database is completed, the
+data is taken as input by the algorithm. At this stage, sound and text
+are processed with separate features and extractions. In the next
+step, the data obtained from both speech and text are subjected to
+feature extraction. The features obtained as a result of this process
+are given to the Machine Learning algorithm. In the last stage, the
+data coming to the classification algorithm shows the emotion
+according to the happy, neutral, sad, angry and fear emotions.
 
 # REFERENCES 
 
