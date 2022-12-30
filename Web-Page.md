@@ -1,1 +1,0 @@
-You can access the project's website here: https://speechemotionrecog.wixsite.com/emotion-recognition
