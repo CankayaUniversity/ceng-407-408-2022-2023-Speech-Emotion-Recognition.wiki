@@ -67,15 +67,15 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 
 ## List of Figures
 >
-> Figure 1 All Sprints of the Project on the Board
+* > Figure 1 All Sprints of the Project on the Board
 >
-> Figure 2 Scrum Board with Tasks
+* > Figure 2 Scrum Board with Tasks
 >
-> Figure 3 Gantt Chart of Work Plan
+* > Figure 3 Gantt Chart of Work Plan
 >
-> Figure 4 Class Diagram of Simulacrum Project
+* > Figure 4 Class Diagram of Simulacrum Project
 >
-> Figure 5 Activity Diagram of Scenario Generator
+* > Figure 5 Activity Diagram of Scenario Generator
 >
 > Figure 6 Project Components of Simulacrum
 >
