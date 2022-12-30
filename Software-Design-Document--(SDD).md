@@ -289,9 +289,9 @@ given by the system is directly indicated with a percentile
 expression. However, there is also information about the content of
 the uploaded file.
 
-3.2  ## Architecture Design of Speech Emotion Recognition 
+## 3.2 Architecture Design of Speech Emotion Recognition 
 
-     ###  3.2.2 Profile Management
+     ###  **3.2.2 Profile Management**
 
 * **Summary**: This system is used by user. Users can register, login,
 upload files, run the system and exit from the system.
