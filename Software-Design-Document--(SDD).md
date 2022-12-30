@@ -1,79 +1,69 @@
-**ÇANKAYA UNIVERSITY**
+                                                         ÇANKAYA UNIVERSITY  
+                                                Software Requirements Specification  
 
-> **Software Design**
->
-> **Document**
->
-> **Speech Emotion Recognition**
->
-> **Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif  Aybüke
-> Coşkun - 201811018,**
->
-> **Şima Kayısı - 201811043, İhsan Bardakcı - 201717007**
-
-26/12/2022
+                                                     Speech Emotion Recognition
+Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 201811018 , Şima Kayısı - 201811043, İhsan Bardakcı - 201717007
 
 **Table of Contents**
 
-[1. INTRODUCTION](#introduction) **3**
+[1. INTRODUCTION](#introduction) 
 
-> [1.1 Purpose](#purpose) 3
+> [1.1 Purpose](#purpose) 
 >
-> [1.2 Scope](#scope) 3
+> [1.2 Scope](#scope) 
 >
-> [1.3 Glossary](#glossary) 3
+> [1.3 Glossary](#glossary) 
 >
-> [1.4 Overview of Document](#overview-of-document) 4
+> [1.4 Overview of Document](#overview-of-document) 
 >
-> [1.5 Motivation](#motivation) 4
+> [1.5 Motivation](#motivation) 
 
-[2. DESIGN OVERVIEW](#design-overview) **4**
+[2. DESIGN OVERVIEW](#design-overview) 
 
-> [2.1 Description of Problem](#description-of-problem) 4
+> [2.1 Description of Problem](#description-of-problem) 
 >
-> [2.2 Technologies Used](#technologies-used) 4
+> [2.2 Technologies Used](#technologies-used) 
 >
-> [2.3 Design Summary](#design-summary) 4
+> [2.3 Design Summary](#design-summary) 
 
-[3. ARCHITECTURE DESIGN](#architecture-design) **5**
+[3. ARCHITECTURE DESIGN](#architecture-design) 
 
-> [3.1 Simulation Design Approach](#simulation-design-approach) 5
+> [3.1 Simulation Design Approach](#simulation-design-approach) 
 >
-> [3.1.1 Class Diagram](#class-diagram) 7
+> [3.1.1 Class Diagram](#class-diagram) 
 >
 > [Figure 2 Class Diagram of Speech Emotion Recognition
 > project](#figure-2-class-diagram-of-speech-emotion-recognition-project)
-> 7
 >
 > [3.2 Architecture Design of Speech Emotion
-> Recognition](#architecture-design-of-speech-emotion-recognition) 8
+> Recognition](#architecture-design-of-speech-emotion-recognition) 
 >
-> [3.2.1 Profile Management](#profile-management) 8
+> [3.2.1 Profile Management](#profile-management) 
 >
-> [3.2.2 Main Page](#main-page) 8
+> [3.2.2 Main Page](#main-page) 
 >
-> [3.2.3 Speech Page](#speech-page) 9
+> [3.2.3 Speech Page](#speech-page) 
 >
-> [3.2.4 Text Page](#text-page) 9
+> [3.2.4 Text Page](#text-page) 
 >
-> [3.2.5 Result Page](#result-page) 10
+> [3.2.5 Result Page](#result-page) 
 >
-> [3.3 Activity Diagram](#activity-diagram) 11
+> [3.3 Activity Diagram](#activity-diagram) 
 
-[4. USE CASE REALIZATIONS](#use-case-realizations) **12**
+[4. USE CASE REALIZATIONS](#use-case-realizations) 
 
-> [4.1 Brief Description of Figure 4](#brief-description-of-figure-4) 13
+> [4.1 Brief Description of Figure 4](#brief-description-of-figure-4) 
 >
 > [4.1.1 Frequently Asked Questions
-> Design](#frequently-asked-questions-design) 13
+> Design](#frequently-asked-questions-design) 
 >
-> [4.1.2 Main Menu Design](#main-menu-design) 13
+> [4.1.2 Main Menu Design](#main-menu-design) 
 >
-> [4.1.3 Exit Design](#exit-design) 13
+> [4.1.3 Exit Design](#exit-design) 3
 
-[5. DETECTION](#detection) **13**
+[5. DETECTION](#detection) 
 
-[6. REFERENCES](#references) **15**
+[6. REFERENCES](#references) 
 
 > **[List of Figures]{.underline}**
 >
