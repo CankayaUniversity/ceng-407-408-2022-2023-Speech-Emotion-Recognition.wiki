@@ -59,7 +59,7 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 >
 > [4.1.2 Main Menu Design](#main-menu-design) 
 >
-> [4.1.3 Exit Design](#exit-design) 3
+> [4.1.3 Exit Design](#exit-design) 
 
 [5. DETECTION](#detection) 
 
