@@ -291,17 +291,17 @@ the uploaded file.
 
 2.  ## Architecture Design of Speech Emotion Recognition 
 
-    1.  ### **Profile Management** 
+*     1.  ### **Profile Management** 
 
 **Summary**: This system is used by user. Users can register, login,
 upload files, run the system and exit from the system.
 >
-**Actor**: User
+* **Actor**: User
 >
 **Precondition**: User must log in to the Speech Emotion Recognition
 website.
 >
-**Basic Sequence:**
+* **Basic Sequence:**
 
 1.  User must register if s/he doesn't have an account.
 
@@ -313,22 +313,22 @@ website.
 
 4.  User can exit from the system by selecting exit button.
 
-**Exception:** Database connection may be failed.
+* **Exception:** Database connection may be failed.
 >
 **Post Conditions:** None
 >
-**Priority:** Low
+* **Priority:** Low
 
 ### **Main Page** 
 
-**Summary:** On the main page, the user can choose between the audio
+* **Summary:** On the main page, the user can choose between the audio
 file loading screen or the page to enter text.
 >
-**Actor:** User
+* **Actor:** User
 >
-**Precondition:** User must be logged in.
+* **Precondition:** User must be logged in.
 >
-**Basic Sequence:**
+* **Basic Sequence:**
 
 1.  The user can choose what he wants from the \"Speech\" or \"Text\"
     section on the main page.
@@ -338,23 +338,23 @@ file loading screen or the page to enter text.
 
 3.  User can exit from the system by selecting the exit button.
 
-**Exception:** None
+* **Exception:** None
 >
-**Post Conditions:** None
+* **Post Conditions:** None
 >
-> **Priority:** Medium
+* **Priority:** Medium
 
 ### **Speech Page** 
 
-**Summary:** User should upload the audio file that he wants to
+* **Summary:** User should upload the audio file that he wants to
 > analyze to the system.
 >
-**Actor:** User
+* **Actor:** User
 >
-**Precondition:** User must be logged in and select \"Speech\" from
+* **Precondition:** User must be logged in and select \"Speech\" from
 the main page.
 >
-**Basic Sequence:**
+* **Basic Sequence:**
 
 1.  The user must upload the desired file to the system by dragging it
     from the \"File Upload\" section or selecting it from his own
@@ -369,24 +369,24 @@ the main page.
 4.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page.
 
-**Exception:** Database connection can be failed.
+* **Exception:** Database connection can be failed.
 >
-**Post Conditions:** After the file is uploaded and submitted, the
+* **Post Conditions:** After the file is uploaded and submitted, the
 system should process this file.
 >
-**Priority:** High
+* **Priority:** High
 
 ### **Text Page** 
 
-**Summary:** The user should write the text that he wants to analyze
+* **Summary:** The user should write the text that he wants to analyze
 into the system.
 >
-**Actor:** User
+* **Actor:** User
 >
 **Precondition:** User must be logged in and select \"Text\" from the
 main page.
 >
-**Basic Sequence:**
+* **Basic Sequence:**
 
 1.  The user should write the text that he wants to write in the
     relevant part of the \"Text\" page.
@@ -397,25 +397,25 @@ main page.
 3.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page
 
-**Exception:** Database connection can be failed.
+* **Exception:** Database connection can be failed.
 >
-**Post Conditions:** After the text is written, the system must
+* **Post Conditions:** After the text is written, the system must
 process it.
 >
-**Priority:** High
+* **Priority:** High
 
 ### **Result Page** 
 
-**Summary:** The user will see the result of the text he has written
+* **Summary:** The user will see the result of the text he has written
 on this page or the result of the audio file he has uploaded.
 >
-**Actor:** User, System
+* **Actor:** User, System
 >
-**Precondition:** The user must be logged in and have written the text
+* **Precondition:** The user must be logged in and have written the text
 that he wants to be processed from the \"Text\" section or uploaded
 the file that he wants to be processed from the \"Speech\" section.
 >
-**Basic Sequence:**
+* **Basic Sequence:**
 
 1.  The user should make a choice according to which type he wants to
     progress on this page.
@@ -428,11 +428,11 @@ the file that he wants to be processed from the \"Speech\" section.
 
 4.  This result will be displayed to the user on the page with emojis.
 
-**Exception:** Database connection can be failed.
+* **Exception:** Database connection can be failed.
 >
-**Post Conditions:** None
+* **Post Conditions:** None
 >
-**Priority:** High
+* **Priority:** High
 
 ## Activity Diagram 
 
