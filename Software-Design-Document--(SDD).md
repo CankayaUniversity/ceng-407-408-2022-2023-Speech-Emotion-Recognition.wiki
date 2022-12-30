@@ -262,7 +262,7 @@ create quality products in scheduled time
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
 
-![]("C:\Users\ELIF\Desktop\WorkPlan_SER.png")
+![WorkPlan_SER](https://user-images.githubusercontent.com/116352884/201317980-96511928-0c5d-4997-bf0e-8de041dd8ee4.png)
 
 > *Figure 1 Project Work Plan*
 
