@@ -434,7 +434,7 @@ the file that he wants to be processed from the \"Speech\" section.
 >
 * **Priority:** High
 
-## Activity Diagram 
+## 3.3 Activity Diagram 
 
 ![activity](https://user-images.githubusercontent.com/116352884/210103459-d35cb9c6-828a-42da-b410-dae8384d00a5.png)
 >
