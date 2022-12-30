@@ -171,7 +171,7 @@ fields.
 >
 2.  # DESIGN OVERVIEW
 
-  ## Description of Problem 
+  ## 2.1 Description of Problem 
 
 One problem with speech emotion recognition is that it can be difficult
 to accurately perceive and identify emotions in speech because of the
@@ -183,7 +183,7 @@ Another problem is that speech can be affected by a variety of factors
 that can distort expressed emotions. For example, background noise,
 accent, and speaking style can affect perceived emotion in speech.
 
-  ## Technologies Used
+  ## 2.2 Technologies Used
 
 This software will communicate with Python to handle image, audio and
 text processing. Machine learning algorithms, artificial neural networks
@@ -192,7 +192,7 @@ audio analysis, will also be used. Java Script and React will be used
 for the design. This software can run on Microsoft Windows, Linux and
 macOS.
 
-  ## Design Summary
+  ## 2.3 Design Summary
 
 To create a speech emotion recognition system, the following steps are
 followed:
