@@ -9,7 +9,7 @@
                                                        Şima KAYISI - 201811043
                                                      İhsan BARDAKCI - 201717007
 
-**Table of Contents**
+# Table of Contents
 
 [1. INTRODUCTION](#introduction) 
 
