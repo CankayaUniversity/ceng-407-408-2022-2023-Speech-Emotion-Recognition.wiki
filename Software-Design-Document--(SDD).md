@@ -291,7 +291,7 @@ the uploaded file.
 
 2.  ## Architecture Design of Speech Emotion Recognition 
 
-*     1.  ### **Profile Management** 
+   1.  ### **Profile Management** 
 
 **Summary**: This system is used by user. Users can register, login,
 upload files, run the system and exit from the system.
@@ -303,15 +303,15 @@ website.
 >
 * **Basic Sequence:**
 
-1.  User must register if s/he doesn't have an account.
+> 1.  User must register if s/he doesn't have an account.
 
-2.  User shall login to the system by entering his/her username and
+> 2.  User shall login to the system by entering his/her username and
     password.
 
-3.  The user can see the results of the files uploaded to the system in
+> 3.  The user can see the results of the files uploaded to the system in
     the My Account section.
 
-4.  User can exit from the system by selecting exit button.
+> 4.  User can exit from the system by selecting exit button.
 
 * **Exception:** Database connection may be failed.
 >
@@ -330,13 +330,13 @@ file loading screen or the page to enter text.
 >
 * **Basic Sequence:**
 
-1.  The user can choose what he wants from the \"Speech\" or \"Text\"
+> 1.  The user can choose what he wants from the \"Speech\" or \"Text\"
     section on the main page.
 
-2.  The user is directed to the relevant page according to the selection
+> 2.  The user is directed to the relevant page according to the selection
     he has chosen.
 
-3.  User can exit from the system by selecting the exit button.
+> 3.  User can exit from the system by selecting the exit button.
 
 * **Exception:** None
 >
@@ -356,17 +356,17 @@ the main page.
 >
 * **Basic Sequence:**
 
-1.  The user must upload the desired file to the system by dragging it
+> 1.  The user must upload the desired file to the system by dragging it
     from the \"File Upload\" section or selecting it from his own
     computer.
 
-2.  After the installation to the system is finished, he should press
+> 2.  After the installation to the system is finished, he should press
     the \"Submit\" button.
 
-3.  If he has uploaded a wrong file, he should delete the uploaded file
+> 3.  If he has uploaded a wrong file, he should delete the uploaded file
     by pressing the trash icon.
 
-4.  After pressing the \"Submit\" button, the system will redirect to
+> 4.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page.
 
 * **Exception:** Database connection can be failed.
@@ -388,13 +388,13 @@ main page.
 >
 * **Basic Sequence:**
 
-1.  The user should write the text that he wants to write in the
+> 1.  The user should write the text that he wants to write in the
     relevant part of the \"Text\" page.
 
-2.  After the writing process is finished, he should press the
+> 2.  After the writing process is finished, he should press the
     \"Submit\" button.
 
-3.  After pressing the \"Submit\" button, the system will redirect to
+> 3.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page
 
 * **Exception:** Database connection can be failed.
@@ -417,16 +417,16 @@ the file that he wants to be processed from the \"Speech\" section.
 >
 * **Basic Sequence:**
 
-1.  The user should make a choice according to which type he wants to
+> 1.  The user should make a choice according to which type he wants to
     progress on this page.
 
-2.  After completing his selection, he should press the \"Evaluate\"
+> 2.  After completing his selection, he should press the \"Evaluate\"
     button.
 
-3.  After pressing the \"Evaluate\" button, the system will process this
+> 3.  After pressing the \"Evaluate\" button, the system will process this
     file and generate a result.
 
-4.  This result will be displayed to the user on the page with emojis.
+> 4.  This result will be displayed to the user on the page with emojis.
 
 * **Exception:** Database connection can be failed.
 >
@@ -455,7 +455,7 @@ the result will be displayed.
 #  
 ![usecase](https://user-images.githubusercontent.com/116352884/210103630-743b6d66-8772-4ba6-933f-304631b1965e.png)
 
-*Figure 4 Project Components of Speech Emotion Recognition*
+> *Figure 4 Project Components of Speech Emotion Recognition*
 
 ## Brief Description of *Figure 4* 
 
@@ -491,7 +491,7 @@ from that article.
 
 ![detec](https://user-images.githubusercontent.com/116352884/210103739-cf0706b3-0ef0-446c-aebf-dd79c793eb95.png)
 
-*Figure 5 Project System Overview*
+> *Figure 5 Project System Overview*
 
 In this project, the technique of receiving and processing voice data
 as input and emotion recognition with voice + text was used to create
