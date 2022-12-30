@@ -268,8 +268,7 @@ on a Project Work Plan table (Figure 1).
 
 ### **Class Diagram** 
 
-![](./media/image4.jpg){width="6.526050962379703in"
-height="7.170720691163605in"}
+![class diagrem]("C:\Users\ELIF\Desktop\class diagram ee.png")
 
 #### Figure 2 Class Diagram of Speech Emotion Recognition project 
 
