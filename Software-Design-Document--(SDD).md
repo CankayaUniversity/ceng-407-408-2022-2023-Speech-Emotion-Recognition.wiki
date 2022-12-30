@@ -266,7 +266,7 @@ on a Project Work Plan table (Figure 1).
 
 > *Figure 1 Project Work Plan*
 
-### ** 3.1.1 Class Diagram** 
+###  3.1.1 Class Diagram 
 
 
 ![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
@@ -291,7 +291,7 @@ the uploaded file.
 
 3.2  ## Architecture Design of Speech Emotion Recognition 
 
-     ### ** 3.2.2 Profile Management** 
+     ###  3.2.2 Profile Management
 
 * **Summary**: This system is used by user. Users can register, login,
 upload files, run the system and exit from the system.
