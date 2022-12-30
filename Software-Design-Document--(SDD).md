@@ -272,7 +272,7 @@ on a Project Work Plan table (Figure 1).
 ![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
 
 
-#### **Figure 2 Class Diagram of Speech Emotion Recognition Project**
+> *Figure 2 Class Diagram of Speech Emotion Recognition Project*
 
 The figure (figure 2) above gives information about the connections
 and interactions within the system. SER (Speech Emotion Recognition)
