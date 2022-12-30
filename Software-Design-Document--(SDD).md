@@ -319,7 +319,7 @@ website.
 >
 * **Priority:** Low
 
-### **Main Page** 
+### 3.2.2 Main Page
 
 * **Summary:** On the main page, the user can choose between the audio
 file loading screen or the page to enter text.
@@ -344,7 +344,7 @@ file loading screen or the page to enter text.
 >
 * **Priority:** Medium
 
-### **Speech Page** 
+### 3.2.3 Speech Page
 
 * **Summary:** User should upload the audio file that he wants to
 > analyze to the system.
@@ -376,7 +376,7 @@ system should process this file.
 >
 * **Priority:** High
 
-### **Text Page** 
+### 3.2.4 Text Page
 
 * **Summary:** The user should write the text that he wants to analyze
 into the system.
@@ -404,7 +404,7 @@ process it.
 >
 * **Priority:** High
 
-### **Result Page** 
+### 3.2.5 Result Page
 
 * **Summary:** The user will see the result of the text he has written
 on this page or the result of the audio file he has uploaded.
@@ -450,21 +450,21 @@ this process, he should go to the result page and evaluate the part he
 chose. After this process, the sound analysis will be completed and
 the result will be displayed.
 
-# USE CASE REALIZATIONS 
+# 4.USE CASE REALIZATIONS 
 
 #  
 ![usecase](https://user-images.githubusercontent.com/116352884/210103630-743b6d66-8772-4ba6-933f-304631b1965e.png)
 
 > *Figure 4 Project Components of Speech Emotion Recognition*
 
-## Brief Description of *Figure 4* 
+## 4.1 Brief Description of *Figure 4* 
 
 Speech Emotion Recognition Project Components are shown in Figure 4.
 All designed systems of the speech Emotion Recognition project are
 shown in the block diagram in the figure. The system has 3
 subcomponents, 1 of which has its subcomponent.
 
-### **Frequently Asked Questions** **Design** 
+### 4.1.1 Frequently Asked Questions Design 
 
 Frequently Asked Questions (FAQ) are designed to contain information
 about the software and the Main Menu. Here are tips on how to use the
@@ -472,7 +472,7 @@ software. In addition, information such as on which metrics it was
 resolved and approximately what accuracy value was found are also
 included.
 
-### **Main Menu Design**
+### 4.1.2 Main Menu Design
 
 The Main Menu is designed to allow users to easily use the developed
 Speech Emotion Recognition software. The GUI consists of three main
@@ -483,11 +483,11 @@ and use it. Users can upload an audio file and learn emotions from
 this file. The user can also write an article and learn the emotion
 from that article.
 
-### **Exit Design** 
+### 4.1.3 Exit Design
 
 The exit header is used to log off and log out of the software.
 
-# DETECTION
+# 5. DETECTION
 
 ![detec](https://user-images.githubusercontent.com/116352884/210103739-cf0706b3-0ef0-446c-aebf-dd79c793eb95.png)
 
@@ -507,6 +507,6 @@ are given to the Machine Learning algorithm. In the last stage, the
 data coming to the classification algorithm shows the emotion
 according to the happy, neutral, sad, angry and fear emotions.
 
-# REFERENCES 
+# 6. REFERENCES 
 
 1.  [[https://deliverypdf.ssrn.com/delivery.php?ID=505074082114096020101003119003107029049047056084030089124066087009123068127099064002052103055052104116023097116122003064082097028045036041065026018101019006026003025077028077026080123094096093068095091117071118025067012027074116117097106115010120083126&EXT=pdf&INDEX=TRUE]{.underline}](https://deliverypdf.ssrn.com/delivery.php?ID=505074082114096020101003119003107029049047056084030089124066087009123068127099064002052103055052104116023097116122003064082097028045036041065026018101019006026003025077028077026080123094096093068095091117071118025067012027074116117097106115010120083126&EXT=pdf&INDEX=TRUE)
