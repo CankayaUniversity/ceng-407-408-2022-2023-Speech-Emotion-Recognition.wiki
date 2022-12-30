@@ -261,14 +261,16 @@ create quality products in scheduled time
 
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
+![class diagram ee](https://user-images.githubusercontent.com/116352884/210102817-35f7f18e-6c21-4f09-9af1-3da8c7cca00c.png)
 
-![WorkPlan_SER](https://user-images.githubusercontent.com/116352884/201317980-96511928-0c5d-4997-bf0e-8de041dd8ee4.png)
+![WorkPlan_SER](blob:https://web.whatsapp.com/29d162a3-d9b6-45fb-94ad-65b2226dd9cd)
 
 > *Figure 1 Project Work Plan*
 
 ### **Class Diagram** 
 
-![class diagrem]("C:\Users\ELIF\Desktop\class diagram ee.png")
+![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
+
 
 #### Figure 2 Class Diagram of Speech Emotion Recognition project 
 
