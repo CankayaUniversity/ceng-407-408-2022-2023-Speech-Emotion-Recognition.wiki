@@ -183,7 +183,7 @@ Another problem is that speech can be affected by a variety of factors
 that can distort expressed emotions. For example, background noise,
 accent, and speaking style can affect perceived emotion in speech.
 
-   2.2  ## Technologies Used
+  ##  2.2 Technologies Used
 
 This software will communicate with Python to handle image, audio and
 text processing. Machine learning algorithms, artificial neural networks
@@ -192,7 +192,7 @@ audio analysis, will also be used. Java Script and React will be used
 for the design. This software can run on Microsoft Windows, Linux and
 macOS.
 
-  2.3  ## Design Summary
+  ## 2.3 Design Summary
 
 To create a speech emotion recognition system, the following steps are
 followed:
@@ -228,36 +228,36 @@ ensure it can correctly classify emotions in unseen data.
 
 3.  # ARCHITECTURE DESIGN
 
-    3.1  ## Simulation Design Approach 
+    ## 3.1 Simulation Design Approach 
 
-> We preferred Agile Methodology, one of the software development
-> methodologies, to develop the project. The Agile methodology is a way
-> to manage a project by dividing it into several phases. It includes
-> improvement at every stage. The agile methodology encourages ongoing
-> testing and development throughout the project\'s software development
-> lifecycle. One of the simplest and most efficient methods for
-> translating a vision for a business need into software solutions is
-> the agile software development methodology. The term \"agile\" is used
-> to describe methods for developing software that involves ongoing
-> planning, learning, and improvement, teamwork, evolutionary
-> development, and early delivery. It promotes adaptable reactions to
-> change.
+We preferred Agile Methodology, one of the software development
+methodologies, to develop the project. The Agile methodology is a way
+to manage a project by dividing it into several phases. It includes
+improvement at every stage. The agile methodology encourages ongoing
+testing and development throughout the project\'s software development
+lifecycle. One of the simplest and most efficient methods for
+translating a vision for a business need into software solutions is
+the agile software development methodology. The term \"agile\" is used
+to describe methods for developing software that involves ongoing
+planning, learning, and improvement, teamwork, evolutionary
+development, and early delivery. It promotes adaptable reactions to
+change.
 >
-> We chose the Scrum method, one of the Agile methodologies, for our
-> project. Scrum is iterative and incremental. In Scrum, main work is
-> divided into sprints which should be completed within a certain period
-> of time. Every Sprint includes tasks.
+We chose the Scrum method, one of the Agile methodologies, for our
+project. Scrum is iterative and incremental. In Scrum, main work is
+divided into sprints which should be completed within a certain period
+of time. Every Sprint includes tasks.
 >
-> The development team and the project\'s mentor should hold a meeting
-> of at least 40 minutes each week. Scrum has three main roles which are
-> product owner, scrum master and development team. Product owner
-> delivers the requirements, scrum master manages the development team.
-> Development team is the group of developers who work on the project
-> according to schedule. There are some benefits to using Scrum. The
-> first benefit is that short sprints and constant feedback make it
-> simpler to deal with changes. Another benefit is problems can be
-> handled quickly due to weekly meetings. Also, it makes it possible to
-> create quality products in scheduled time
+The development team and the project\'s mentor should hold a meeting
+of at least 40 minutes each week. Scrum has three main roles which are
+product owner, scrum master and development team. Product owner
+delivers the requirements, scrum master manages the development team.
+Development team is the group of developers who work on the project
+according to schedule. There are some benefits to using Scrum. The
+first benefit is that short sprints and constant feedback make it
+simpler to deal with changes. Another benefit is problems can be
+handled quickly due to weekly meetings. Also, it makes it possible to
+create quality products in scheduled time
 
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
