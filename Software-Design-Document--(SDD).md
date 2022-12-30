@@ -315,7 +315,7 @@ website.
 
 * **Exception:** Database connection may be failed.
 >
-**Post Conditions:** None
+* **Post Conditions:** None
 >
 * **Priority:** Low
 
@@ -438,7 +438,7 @@ the file that he wants to be processed from the \"Speech\" section.
 
 ![activity](https://user-images.githubusercontent.com/116352884/210103459-d35cb9c6-828a-42da-b410-dae8384d00a5.png)
 >
-### **Figure 3 Activity Diagram of SER*
+### *Figure 3 Activity Diagram of SER*
 >
 *Figure 3* shows how the SER works as an activity diagram. The user
 will be able to use the SER system by following a simple way. First of
