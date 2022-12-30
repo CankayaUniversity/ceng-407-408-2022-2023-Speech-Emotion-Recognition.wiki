@@ -269,25 +269,26 @@ on a Project Work Plan table (Figure 1).
 
 ### **Class Diagram** 
 
+
 ![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
 
 
 #### Figure 2 Class Diagram of Speech Emotion Recognition project 
 
-> The figure (figure 2) above gives information about the connections
-> and interactions within the system. SER (Speech Emotion Recognition)
-> includes other classes, that is, all systems included in the project.
-> The profile class represents all users using the system. The Text
-> class expresses and contains the text written inside itself. In the
-> Speech section, there is the audio file uploaded by the user. On the
-> Questions page, there are brief information about the use of the
-> system and questions about the use of this system. In the Speech
-> emotion Recognition class, there are expressions containing the result
-> of the text or audio file uploaded to the Speech Emotion Recognition
-> system. In addition to these, the exact measurement or calculation
-> given by the system is directly indicated with a percentile
-> expression. However, there is also information about the content of
-> the uploaded file.
+The figure (figure 2) above gives information about the connections
+and interactions within the system. SER (Speech Emotion Recognition)
+includes other classes, that is, all systems included in the project.
+The profile class represents all users using the system. The Text
+class expresses and contains the text written inside itself. In the
+Speech section, there is the audio file uploaded by the user. On the
+Questions page, there are brief information about the use of the
+system and questions about the use of this system. In the Speech
+emotion Recognition class, there are expressions containing the result
+of the text or audio file uploaded to the Speech Emotion Recognition
+system. In addition to these, the exact measurement or calculation
+given by the system is directly indicated with a percentile
+expression. However, there is also information about the content of
+the uploaded file.
 
 2.  ## Architecture Design of Speech Emotion Recognition 
 
