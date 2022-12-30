@@ -144,30 +144,30 @@ User | People who want to use application
 
 ## Overview of Document 
 
-> The remaining chapters and their contents are listed below.
->
-> Section 2 is an architectural design that describes the development
-> stages of the project. Also included is a project system and
-> architectural design class diagram that describes actors, exceptions,
-> basic sequences, priorities, preconditions, and postconditions.
-> Additionally, this section contains an activity diagram for the
-> Scenario Generator.
->
-> Section 3 is realization of the use case. This section presents and
-> describes a block diagram of a system designed according to the use
-> cases in the SRS document.
->
-> Section 4 is about the environment. This section showed a sample frame
-> of the environment from the prototype to illustrate the scenario.
+The remaining chapters and their contents are listed below.
+
+Section 2 is an architectural design that describes the development
+stages of the project. Also included is a project system and
+architectural design class diagram that describes actors, exceptions,
+basic sequences, priorities, preconditions, and postconditions.
+Additionally, this section contains an activity diagram for the
+Scenario Generator.
+
+Section 3 is realization of the use case. This section presents and
+describes a block diagram of a system designed according to the use
+cases in the SRS document.
+
+Section 4 is about the environment. This section showed a sample frame
+of the environment from the prototype to illustrate the scenario.
 
 ## Motivation 
 
-> We are a group of final-year students of computer engineering
-> department. As a group, we chose the project of making mood analysis
-> from sound and text. In this project, we aimed to include technologies
-> in the fields of education, social and humanity. We are interested in
-> speech processing, image processing and artificial intelligence
-> fields.
+We are a group of final-year students of computer engineering
+department. As a group, we chose the project of making mood analysis
+from sound and text. In this project, we aimed to include technologies
+in the fields of education, social and humanity. We are interested in
+speech processing, image processing and artificial intelligence
+fields.
 
 # DESIGN OVERVIEW
 
