@@ -3,11 +3,11 @@
 
                                                      Speech Emotion Recognition
 
-                                                     Abdullah Özder - 202011410
-                                                      Furkan Duran - 201811027
-                                                    Elif Aybüke Coşkun - 201811018 
-                                                       Şima Kayısı - 201811043
-                                                     İhsan Bardakcı - 201717007
+                                                     Abdullah ÖZDER - 202011410
+                                                      Furkan DURAN - 201811027
+                                                    Elif Aybüke COŞKUN - 201811018 
+                                                       Şima KAYISI - 201811043
+                                                     İhsan BARDAKCI - 201717007
 
 **Table of Contents**
 
