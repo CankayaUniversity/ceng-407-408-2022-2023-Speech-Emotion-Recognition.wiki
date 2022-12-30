@@ -65,7 +65,7 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 
 [6. REFERENCES](#references) 
 
-> **[List of Figures]{.underline}**
+> **[List of Figures]
 >
 > Figure 1 All Sprints of the Project on the Board
 >
