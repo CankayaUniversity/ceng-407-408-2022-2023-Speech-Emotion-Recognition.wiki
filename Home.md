@@ -16,4 +16,5 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 * [Project Work Plan_SER](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Project-Work-Plan)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Software-Requirements-Specification-(SRS))
 * [Project Web Page](https://speechemotionrecog.wixsite.com/emotion-recognition)
+* [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Software-Design-Document--(SDD))
 
