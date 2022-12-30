@@ -77,7 +77,7 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 >
 * > Figure 5 Activity Diagram of Scenario Generator
 >
-> Figure 6 Project Components of Simulacrum
+* Figure 6 Project Components of Simulacrum
 >
 > Figure 7 Wounded Person in Training Environment
 >
