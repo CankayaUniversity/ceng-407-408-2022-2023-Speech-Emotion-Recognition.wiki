@@ -261,7 +261,6 @@ create quality products in scheduled time
 
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
-![class diagram ee](https://user-images.githubusercontent.com/116352884/210102817-35f7f18e-6c21-4f09-9af1-3da8c7cca00c.png)
 
 ![WorkPlan_SER](blob:https://web.whatsapp.com/29d162a3-d9b6-45fb-94ad-65b2226dd9cd)
 
@@ -273,7 +272,7 @@ on a Project Work Plan table (Figure 1).
 ![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
 
 
-#### Figure 2 Class Diagram of Speech Emotion Recognition project 
+#### **Figure 2 Class Diagram of Speech Emotion Recognition Project**
 
 The figure (figure 2) above gives information about the connections
 and interactions within the system. SER (Speech Emotion Recognition)
@@ -294,15 +293,15 @@ the uploaded file.
 
     1.  ### **Profile Management** 
 
-> **Summary**: This system is used by user. Users can register, login,
-> upload files, run the system and exit from the system.
+**Summary**: This system is used by user. Users can register, login,
+upload files, run the system and exit from the system.
 >
-> **Actor**: User
+**Actor**: User
 >
-> **Precondition**: User must log in to the Speech Emotion Recognition
-> website.
+**Precondition**: User must log in to the Speech Emotion Recognition
+website.
 >
-> **Basic Sequence:**
+**Basic Sequence:**
 
 1.  User must register if s/he doesn't have an account.
 
