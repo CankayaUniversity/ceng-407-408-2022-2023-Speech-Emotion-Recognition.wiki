@@ -5,7 +5,7 @@
 Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 201811018 , Şima Kayısı - 201811043, İhsan Bardakcı - 201717007
 
 >
-> **Table of Contents**
+**Table of Contents**
 
 [1. INTRODUCTION](#introduction) 
 
@@ -24,8 +24,6 @@ Abdullah Özder - 202011410, Furkan Duran - 201811027, Elif Aybüke Coşkun - 20
 > [2.1 Product Perspective](#product-perspective) 
 >
 > [2.1.1. Development Methodology](#development-methodology)
->
-> 2.1.2. Product Features 
 >
 > [2.2 User Characteristic](#user-characteristic) 
 >
