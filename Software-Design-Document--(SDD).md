@@ -162,7 +162,7 @@ Additionally, this section contains an activity diagram for the
 Project.
 
 Section 4 is about use case realization. This section showed 
-Brief Description of *Figure 4* ,Frequently Asked Questions Design,
+Brief Description of Figure 4 ,Frequently Asked Questions Design,
 Main Menu Design and Exit Design.
 
 ## 1.5 Motivation 
