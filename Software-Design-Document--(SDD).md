@@ -103,7 +103,7 @@ We define the SER system as a collection of methodologies that process
 and classify speech signals to detect embedded emotions. Such systems
 can be used in speech analytics with interactive visitor agents, as
 well as in a variety of operational areas. In this study, we try to
-determine the underlying emotions(happy, sad, angry..) of recorded
+determine the underlying emotions(happy, sad, angry,neutral) of recorded
 speech by examining the acoustic properties of the auditory data of
 the recordings.
 
