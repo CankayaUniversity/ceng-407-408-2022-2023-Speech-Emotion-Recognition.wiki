@@ -151,19 +151,19 @@ User | People who want to use application
 
 The remaining chapters and their contents are listed below.
 
-Section 2 is an architectural design that describes the development
+Section 2 is about design overview.Also include description of problem
+and technologies used. 
+
+Section 3  is an architectural design that describes the development
 stages of the project. Also included is a project system and
 architectural design class diagram that describes actors, exceptions,
 basic sequences, priorities, preconditions, and postconditions.
 Additionally, this section contains an activity diagram for the
-Scenario Generator.
+Project.
 
-Section 3 is realization of the use case. This section presents and
-describes a block diagram of a system designed according to the use
-cases in the SRS document.
-
-Section 4 is about the environment. This section showed a sample frame
-of the environment from the prototype to illustrate the scenario.
+Section 4 is about use case realization. This section showed 
+Brief Description of *Figure 4* ,Frequently Asked Questions Design,
+Main Menu Design and Exit Design.
 
 ## 1.5 Motivation 
 
