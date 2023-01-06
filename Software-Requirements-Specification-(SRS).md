@@ -653,7 +653,7 @@ Here\'s what the user can do with interface:
 -Computer must have the libraries associated with Python. Example:
 Librosa.
 
-\-**Visual Studio Code**: To implement the project, we chose HTML, CSS,
+\-**Visual Studio Code**: To implement the project, we chose HTML, CSS,React
 and Javascript languages ​​that provide more interactive support.
 
 \- **Database**
