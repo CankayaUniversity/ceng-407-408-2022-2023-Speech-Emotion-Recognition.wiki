@@ -1222,17 +1222,17 @@ height="3.7125in"}
 
 >The remaining chapters and their contents are listed below.
 
->Section 4.2 is about design overview. Also include description of problem
+>Section 2 is about design overview. Also include description of problem
 >and technologies used. 
 >
->Section 4.3 is an architectural design that describes the development
+>Section 3 is an architectural design that describes the development
 >stages of the project. Also included is a project system and
 >architectural design class diagram that describes actors, exceptions,
 >basic sequences, priorities, preconditions, and postconditions.
 >Additionally, this section contains an activity diagram for the
 >Project.
 >
->Section 4.4 is about use case realization. This section showed 
+>Section 4 is about use case realization. This section showed 
 >Brief Description of Figure 4, Frequently Asked Questions Design,
 >Main Menu Design and Exit Design.
 
