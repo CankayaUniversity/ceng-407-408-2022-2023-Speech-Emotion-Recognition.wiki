@@ -207,7 +207,7 @@ Speech Emotion Recognition Report
 > seçilir ve duygular tanınır. Bu rapor, konuşma duygu tanıma projemizi
 > kapsar, konuşma ve metinden ruh hali analizi yapma amacımızı açıklar.
 > Proje geliştirmede: Görüntü, ses ve metin işlemeyi yönetmek için
-> Python. Modeli eğitmek için makine öğrenimi algoritmaları ve yapay
+> Python,modeli eğitmek için makine öğrenimi algoritmaları ve yapay
 > sinir ağları kullanılacaktır. Müzik ve ses analizi için bir Python
 > paketi olan Librosa da kullanılacak.
 >
