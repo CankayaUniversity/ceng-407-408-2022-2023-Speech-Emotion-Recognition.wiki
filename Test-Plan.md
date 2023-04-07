@@ -1,19 +1,7 @@
 
 **SPEECH EMOTION RECOGNITION**
 
-*Elif Aybüke COŞKUN-201811018*
-
-*Furkan DURAN-201811027*
-
-*Şima KAYISI-201811043*
-
-*Abdullah ÖZDER-202011410*
-
-*İhsan BARDAKCI-201717007*
-
-Advisor: *Dr. Ayşe Nurdan SARAN*
-
-Table of Contents
+## Table of Contents
 
 [1. INTRODUCTION 1](#introduction)
 
