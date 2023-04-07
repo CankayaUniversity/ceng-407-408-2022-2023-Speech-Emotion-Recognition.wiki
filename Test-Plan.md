@@ -427,7 +427,7 @@ three parts.
      selected and displayed to the user on the result screen along with
      the emoji.
 
-#6.  # DETAILED TEST CASES
+# 6.  # DETAILED TEST CASES
 
 ## 6.1 Home Page
     
