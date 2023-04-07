@@ -345,9 +345,7 @@
  files to be processed by an AI system. The page includes a "Submit"
  button that initiates the upload process.
 
--   **Audio file import:**
-
-When the user clicks on the "Upload Audio" button on the main page of
+-   **Audio file import:**When the user clicks on the "Upload Audio" button on the main page of
  the system, he will be able to select an audio file to be uploaded by
  clicking on the "Choose File" button. Once the user selects the file
  and clicks on the "Open" button, the system should start uploading the
@@ -355,41 +353,32 @@ When the user clicks on the "Upload Audio" button on the main page of
  message. The user should then verify that the uploaded audio file is
  correct.
 
--   **Speech emotion recognition:**
-
- The user will provide an appropriate audio file for the test and load
+-   **Speech emotion recognition:**The user will provide an appropriate audio file for the test and load
  it into the system. The user will then initiate the speech emotion
  recognition test by clicking on the Submit button. The system should
  process the audio file and display the recognized emotion. The user
  should verify that the recognized emotion is correct.
 
--   **Submit button functionality:**
-
- The user will provide an appropriate audio file for the test and load
+-   **Submit button functionality:**The user will provide an appropriate audio file for the test and load
  it into the system. The user will then click on the Submit button to
  initiate the speech emotion recognition test. The system should
  process the audio file and display the recognized emotion. The user
  should verify that the Submit button initiates the test as expected.
 
--   **Error handling:**
-
- The system will be tested for its ability to handle errors such as
+-   **Error handling:**The system will be tested for its ability to handle errors such as
  incorrect file format or upload failure. In case the user attempts to
  upload a file with an incorrect format, the system should display an
  error message and cancel the upload process. If the user interrupts
  the upload process before it is completed, the system should display
  an error message and cancel the upload process.
 
--   **System responsiveness**:
-
- The system will be tested for its responsiveness to user actions and
+-   **System responsiveness**:The system will be tested for its responsiveness to user actions and
  inputs. The user will perform various actions on the system such as
  clicking buttons and entering text. The system should respond to the
  actions in a timely manner. The system's ability to handle multiple
  user inputs simultaneously will also be tested.
 
 ## 5.5 Text Page (TP)
-
 
 The Text Upload Page allows users to enter text to be processed by an
 artificial intelligence system and detect their emotions. The page
