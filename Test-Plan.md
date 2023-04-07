@@ -96,7 +96,8 @@
 > Compatibility testing will also be performed to ensure that the system
 > works on various operating systems and web browsers.
 
-## Terminology
+## 1.4 Terminology
+
 
 | **Acronym** | **Definition**             |
 |-------------|----------------------------|
