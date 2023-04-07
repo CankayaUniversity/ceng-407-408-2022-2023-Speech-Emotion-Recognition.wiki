@@ -248,12 +248,12 @@
 
 5.  # TEST DESIGN SPECIFICATIONS
 
-    1.  ##  Graphical User Interface (GUI)
-
+## 5.1 Graphical User Interface (GUI)
+ 
 > Describe under what conditions the testing of the product is
  considered successful. Some examples are:
 
-## Home Page (HP)
+## 5.2 Home Page (HP)
 
 > The home page is the first page that the user encounters. When Speech
  logs into the emotion recognition system, he will see this page. This
@@ -293,7 +293,7 @@
      respond in the appropriate time frame. The system will only rely
      on one click in case of multiple button clicks.
 
-    1.  ## Login Page (LP)
+## 5.3 Login Page (LP)
 
 > If you do not have an account, you will be directed to the signup
  page. If a user has been registered before, the system is entered by
@@ -338,7 +338,8 @@
      user clicks the button, the system should respond in the
      appropriate time frame.
 
-    1.  ## Speech Page (SP)
+## 5.4 Speech Page (SP)
+   
 
 > The Speech Upload Page is designed to allow users to upload audio
  files to be processed by an AI system. The page includes a "Submit"
@@ -387,7 +388,8 @@
  actions in a timely manner. The system's ability to handle multiple
  user inputs simultaneously will also be tested.
 
-## Text Page (TP)
+## 5.5 Text Page (TP)
+
 
 The Text Upload Page allows users to enter text to be processed by an
 artificial intelligence system and detect their emotions. The page
@@ -418,7 +420,8 @@ explanation is given below.
      entering text. The system is expected to respond to the actions in
      a timely and accurate manner as described above.
 
-    1.  ## Result Page (RP)
+## 5.6 Result Page (RP)
+    
 
 The result page, which is the last part of the project, consists of
 three parts.
