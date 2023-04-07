@@ -1,6 +1,3 @@
-
-**SPEECH EMOTION RECOGNITION**
-
 ## Table of Contents
 
 [1. INTRODUCTION 1](#introduction)
