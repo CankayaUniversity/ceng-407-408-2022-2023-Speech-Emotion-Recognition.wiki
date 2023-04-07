@@ -1,31 +1,14 @@
 # Test Plan of Speech Emotion Recognition
 
 
-Table of Contents
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a2bf8391-7fff-6de7-ece7-23aa31224530"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -18pt;padding-left: 10.350000000000001pt;" aria-level="1"><h1 dir="ltr" style="line-height:1.2;margin-top:12pt;margin-bottom:3pt;" role="presentation"><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">INTRODUCTION</span></h1></li><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -39.8pt;padding-left: 10.899999999999999pt;" aria-level="2"><h2 dir="ltr" style="line-height:1.2;margin-top:12pt;margin-bottom:3pt;" role="presentation"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Version Control</span></h2></li></ol></ol><br /><div dir="ltr" style="margin-left:-5.75pt;" align="left">
 
-1. INTRODUCTION	1
-1.1  Version Control	1
-1.2  Overview	1
-1.3  Scope	1
-1.4  Terminology	1
-2. FEATURES TO BE TESTED	2
-3. FEATURES NOT TO BE TESTED	3
-4. EXIT CRITERIA	4
-5. TEST DESIGN SPECIFICATIONS	4
-5.1  Graphical User Interface (GUI)	4
-5.2  Home Page (HP)	4
-5.3  Login Page (LP)	5
-5.4  Speech Page (SP)	5
-5.5  Text Page (TP)	6
-5.6  Result Page (RP)	7
-6. DETAILED TEST CASES	8
-6.1  Home Page	8
-6.2  Login Page	8
-6.3  Speech Page	9
-6.4  Speech Page	10
-6.5  Speech Page	11
-6.6  Text Page	11
-6.7  Text Page	12
-6.8  Result Page	13
-7. REFERENCES	13
+Version No | Description of Changes | Date
+-- | -- | --
+1.0 | First Version | Apr 7, 2023
 
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
