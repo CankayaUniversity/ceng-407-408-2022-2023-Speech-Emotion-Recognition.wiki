@@ -1,6 +1,5 @@
                                                          ÇANKAYA UNIVERSITY  
-                                                Software Requirements Specification  
-
+                                               Test Design Specifications and Test Cases
                                                      Speech Emotion Recognition
 
                                                      Abdullah ÖZDER - 202011410
