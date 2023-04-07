@@ -12,3 +12,12 @@ Version No | Description of Changes | Date
 </div><br /></b><!--EndFragment-->
 </body>
 </html>
+
+Overview
+
+This test plan covers testing the features and functionality of the Speech Emotion Recognition system. The scope of testing includes verifying users' ability to upload audio files, recognize emotions from uploaded files, correctly handle errors, and respond to user inputs. In addition, the test will also test system performance under different load and usage scenarios. Testing will be performed on the latest version of the system using the most widely used web browsers on Windows, macOS and Linux operating systems. Compatibility of the system with various operating systems and web browsers will also be tested.
+
+Scope
+
+This test plan covers the testing of the Speech Emotion Recognition system's features and functionalities as well as the corresponding test cases. The scope of the testing includes verifying the system's ability to import audio files, recognize emotions from the uploaded files, handle errors appropriately, and maintain responsiveness to user inputs. Additionally, the testing scope will cover the system's performance under various loads and usage scenarios. The latest version of the system will be used for testing on Windows, macOS, and Linux operating systems using the most commonly used web browsers. Compatibility testing will also be performed to ensure that the system works on various operating systems and web browsers.
+
