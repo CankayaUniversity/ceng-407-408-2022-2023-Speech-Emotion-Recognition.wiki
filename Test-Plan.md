@@ -60,7 +60,7 @@
 
 [7. REFERENCES ](#references)
 
-1.  # INTRODUCTION
+# 1.   INTRODUCTION
 
 ## 1.1 Version Control
     
@@ -111,7 +111,7 @@
 | SER         | Speech Emotion Recognition |
 | UAT         | User Acceptance Test       |
 
-2.  # FEATURES TO BE TESTED
+# 2.   FEATURES TO BE TESTED
 
 
 > This section lists and gives a brief description of all the major
@@ -246,7 +246,7 @@
 -   The user acceptance test (UAT) is successfully completed and
      approved by the client.
 
-5.  # TEST DESIGN SPECIFICATIONS
+# 5.   TEST DESIGN SPECIFICATIONS
 
 ## 5.1 Graphical User Interface (GUI)
  
@@ -427,7 +427,7 @@ three parts.
      selected and displayed to the user on the result screen along with
      the emoji.
 
-# 6.  # DETAILED TEST CASES
+# 6.   DETAILED TEST CASES
 
 ## 6.1 Home Page
     
