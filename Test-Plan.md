@@ -119,7 +119,8 @@
 > features to be tested. For each major feature there will be a Test
 > Design Specification added at the end of this document.
 
-**2.1 Home Page**
+## 2.1 Home Page
+
 
 -   **Speech Button Functionality:** The feature of this button tests
      whether the user has been successfully transferred to the "Speech
