@@ -1,4 +1,15 @@
-## Table of Contents
+                                                         ÇANKAYA UNIVERSITY  
+                                                Software Requirements Specification  
+
+                                                     Speech Emotion Recognition
+
+                                                     Abdullah ÖZDER - 202011410
+                                                      Furkan DURAN - 201811027
+                                                    Elif Aybüke COŞKUN - 201811018 
+                                                       Şima KAYISI - 201811043
+                                                     İhsan BARDAKCI - 201717007
+
+# Table of Contents
 
 [1. INTRODUCTION 1](#introduction)
 
@@ -71,7 +82,7 @@
 > system with various operating systems and web browsers will also be
 > tested.
 
-## Scope
+## 1.2 Scope
 
 > This test plan covers the testing of the Speech Emotion Recognition
 > system's features and functionalities as well as the corresponding
