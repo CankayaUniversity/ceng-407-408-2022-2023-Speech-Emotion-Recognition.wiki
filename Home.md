@@ -19,3 +19,4 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Software-Design-Document--(SDD))
 * [Speech Emotion Recognition Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Speech-Emotion-Recognition-Report)
 * [Presentation_407](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Presentation_407)
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Test-Plan)
