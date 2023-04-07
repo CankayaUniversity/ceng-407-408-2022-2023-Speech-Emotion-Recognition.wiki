@@ -380,7 +380,7 @@
 
 ## 5.5 Text Page (TP)
 
-The Text Upload Page allows users to enter text to be processed by an
+> The Text Upload Page allows users to enter text to be processed by an
 artificial intelligence system and detect their emotions. The page
 includes a "Submit" button that starts the upload process. Detailed
 explanation is given below.
@@ -412,7 +412,7 @@ explanation is given below.
 ## 5.6 Result Page (RP)
     
 
-The result page, which is the last part of the project, consists of
+> The result page, which is the last part of the project, consists of
 three parts.
 
 -   **Select Box:** First of all, user tick the box according to whether
