@@ -429,7 +429,8 @@ three parts.
 
 6.  # DETAILED TEST CASES
 
-    1.  ## Home Page
+## 6.1 Home Page
+    
 
 | **Test Scenario**         | Speech and Text Button Functionality                                                    |
 |---------------------------|-----------------------------------------------------------------------------------------|
@@ -444,7 +445,8 @@ three parts.
 |                           | Wait for the SER system to redirect to the relevant page and observe.                   |
 | **Cleanup**               | Log out of the SER system.                                                              |
 
-## Login Page
+## 6.2 Login Page
+
 
 | **Test Scenario**         | Login button                                                       |
 |---------------------------|--------------------------------------------------------------------|
@@ -456,7 +458,8 @@ three parts.
 | **Setup**                 | Having the email and password used when creating a linked account. |
 | **Cleanup**               | Logout                                                             |
 
-## Speech Page
+## 6.3 Speech Page
+
 
 <table>
 <colgroup>
@@ -530,7 +533,7 @@ three parts.
 </tbody>
 </table>
 
-## Speech Page
+## 6.4 Speech Page
 
 <table>
 <colgroup>
@@ -606,7 +609,7 @@ three parts.
 
 ## 
 
-## Speech Page
+## 6.5 Speech Page
 
 <table>
 <colgroup>
@@ -672,7 +675,8 @@ three parts.
 </tbody>
 </table>
 
-## Text Page
+## 6.6 Text Page
+
 
 | **Test Scenario**         | Upload Text                                                                       |
 |---------------------------|-----------------------------------------------------------------------------------|
@@ -687,7 +691,7 @@ three parts.
 |                           | Click on the “Submit” button.                                                     |
 | **Cleanup**               | Delete the text.                                                                  |
 
-## Text Page
+## 6.7 Text Page
 
 | **Test Scenario**         | Submit Button                                                                                                        |
 |---------------------------|----------------------------------------------------------------------------------------------------------------------|
@@ -706,7 +710,8 @@ three parts.
 
 ## 
 
-## Result Page
+
+## 6.8 Result Page
 
 <table>
 <colgroup>
