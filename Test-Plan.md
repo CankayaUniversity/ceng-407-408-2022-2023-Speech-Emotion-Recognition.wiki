@@ -52,13 +52,13 @@
 
 1.  # INTRODUCTION
 
-    1.  ## Version Control
+    1.1  ## Version Control
 
 | **Version No** | **Description of Changes** | **Date**    |
 |----------------|----------------------------|-------------|
 | 1.0            | First Version              | Apr 7, 2023 |
 
-## Overview
+  1.2  ## Overview
 
 > This test plan covers testing the features and functionality of the
 > Speech Emotion Recognition system. The scope of testing includes
