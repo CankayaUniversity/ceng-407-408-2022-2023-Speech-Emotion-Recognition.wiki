@@ -1,18 +1,3 @@
-<img src="media/image1.png" style="width:1.5625in;height:1.5625in" />
-
-**ÇANKAYA UNIVERSITY**
-
-**FACULTY OF ENGINEERING**
-
-**COMPUTER ENGINEERING DEPARTMENT**
-
-**Test Plan, Test Design Specifications and Test Cases**
-
-**Version 1**
-
-**CENG 408**
-
-Innovative System Design and Development II
 
 **SPEECH EMOTION RECOGNITION**
 
