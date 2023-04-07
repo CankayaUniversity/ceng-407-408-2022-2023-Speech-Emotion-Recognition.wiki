@@ -209,27 +209,27 @@
 # FEATURES NOT TO BE TESTED
 
 -   **User interface design and layout:** This includes the visual
-    > design of the application, such as the color scheme, layout, and
-    > placement of elements on the screen. It is not within the scope of
-    > this test plan to evaluate the design of the user interface.
+     design of the application, such as the color scheme, layout, and
+     placement of elements on the screen. It is not within the scope of
+     this test plan to evaluate the design of the user interface.
 
 -   **Compatibility with specific devices or operating systems:** The
-    > application may not be tested on every possible device or
-    > operating system, and therefore it is not feasible to guarantee
-    > compatibility with all of them. The test plan will focus on
-    > testing the application on a representative set of devices and
-    > operating systems.
+     application may not be tested on every possible device or
+     operating system, and therefore it is not feasible to guarantee
+     compatibility with all of them. The test plan will focus on
+     testing the application on a representative set of devices and
+     operating systems.
 
 -   **Network connectivity and speed:** The performance of the
-    > application may be affected by network connectivity and speed, but
-    > it is not within the scope of this test plan to evaluate these
-    > factors.
+     application may be affected by network connectivity and speed, but
+     it is not within the scope of this test plan to evaluate these
+     factors.
 
 -   **Security:** While the application may have security features, such
-    > as password protection, encryption, and access control, it is not
-    > within the scope of this test plan to evaluate these features.
-    > Security testing requires specialized skills and tools and should
-    > be conducted separately.
+     as password protection, encryption, and access control, it is not
+     within the scope of this test plan to evaluate these features.
+     Security testing requires specialized skills and tools and should
+     be conducted separately.
 
 # EXIT CRITERIA
 
@@ -238,154 +238,154 @@
 -   95% of the test cases passed.
 
 -   All defects found during testing are fixed and verified by the
-    > development team.
+     development team.
 
 -   The system stability and performance meet the agreed-upon
-    > requirements.
+     requirements.
 
 -   The user acceptance test (UAT) is successfully completed and
-    > approved by the client.
+     approved by the client.
 
 5.  # TEST DESIGN SPECIFICATIONS
 
     1.  ##  Graphical User Interface (GUI)
 
 > Describe under what conditions the testing of the product is
-> considered successful. Some examples are:
+ considered successful. Some examples are:
 
 ## Home Page (HP)
 
 > The home page is the first page that the user encounters. When Speech
-> logs into the emotion recognition system, he will see this page. This
-> page basically offers the user 2 options. The user can first log in
-> from the "Log in" section and then go to the relevant page by
-> selecting the "Text" section or the "Speech" section.
+ logs into the emotion recognition system, he will see this page. This
+ page basically offers the user 2 options. The user can first log in
+ from the "Log in" section and then go to the relevant page by
+ selecting the "Text" section or the "Speech" section.
 
 -   **Speech and Text Emotion Recognition:** This page, which is the
-    > first and home page of the SER system, is the first page that the
-    > user encounters. On this page, the user must first log into his
-    > account by clicking the "Log in" button. After logging into his
-    > account, he can return to the main page and click on one of the
-    > "Speech" or "Text" buttons. After this process, the SER system
-    > will provide a return that the user is directed to the relevant
-    > page according to his choice.
+     first and home page of the SER system, is the first page that the
+     user encounters. On this page, the user must first log into his
+     account by clicking the "Log in" button. After logging into his
+     account, he can return to the main page and click on one of the
+     "Speech" or "Text" buttons. After this process, the SER system
+     will provide a return that the user is directed to the relevant
+     page according to his choice.
 
 <!-- -->
 
 -   **Speech Button Functionality:** This button should be selected by
-    > users who want to analyze emotion with speech file in the SER
-    > system. After the button is clicked by the user, the SER system
-    > shows a message that the user has been successfully redirected to
-    > the "Speech" page.
+     users who want to analyze emotion with speech file in the SER
+     system. After the button is clicked by the user, the SER system
+     shows a message that the user has been successfully redirected to
+     the "Speech" page.
 
 <!-- -->
 
 -   **Text Button Functionality:** This button should be selected by the
-    > users who want to make emotion analysis with a text file in the
-    > SER system. After the button is clicked by the user, the SER
-    > system shows a message that the user has been successfully
-    > redirected to the "Text" page.
+     users who want to make emotion analysis with a text file in the
+     SER system. After the button is clicked by the user, the SER
+     system shows a message that the user has been successfully
+     redirected to the "Text" page.
 
 <!-- -->
 
 -   **System Response:** The system should respond appropriately to user
-    > actions. After the user clicks the button, the system should
-    > respond in the appropriate time frame. The system will only rely
-    > on one click in case of multiple button clicks.
+     actions. After the user clicks the button, the system should
+     respond in the appropriate time frame. The system will only rely
+     on one click in case of multiple button clicks.
 
     1.  ## Login Page (LP)
 
 > If you do not have an account, you will be directed to the signup
-> page. If a user has been registered before, the system is entered by
-> entering the email and password data. If the same user is to log in
-> with an email, the information comes pre-filled.
+ page. If a user has been registered before, the system is entered by
+ entering the email and password data. If the same user is to log in
+ with an email, the information comes pre-filled.
 
 -   **Email Textbox:** People who want to use the system must register
-    > in advance. Filling in the e-mail address they entered while
-    > creating the registration is used in this section. It is the field
-    > where a valid email account that users used actively before to log
-    > in to the system is entered. This allows people to log into their
-    > accounts.
+     in advance. Filling in the e-mail address they entered while
+     creating the registration is used in this section. It is the field
+     where a valid email account that users used actively before to log
+     in to the system is entered. This allows people to log into their
+     accounts.
 
 -   **Password Textbox:** People who do not have an account in the
-    > system have to create a password associated with their email
-    > account when logging in to them. It is the place where users enter
-    > their passwords that match the email they entered while
-    > registering to the system in order to log in to the system. In
-    > this way, they can log into the system with matching emails and
-    > passwords.
+     system have to create a password associated with their email
+     account when logging in to them. It is the place where users enter
+     their passwords that match the email they entered while
+     registering to the system in order to log in to the system. In
+     this way, they can log into the system with matching emails and
+     passwords.
 
 -   **Remember Me Chechk-box:** Individuals who have created an account
-    > in the system have an email address and a password. This button
-    > saves the email and password information that users need to enter
-    > each time they log in to the system, and prevents them from
-    > re-logging in each time.
+     in the system have an email address and a password. This button
+     saves the email and password information that users need to enter
+     each time they log in to the system, and prevents them from
+     re-logging in each time.
 
 -   **Login Button:** It is the confirmation button that the users have
-    > to press in order to enter the system after the email and password
-    > text-boxes they have entered into the system.
+     to press in order to enter the system after the email and password
+     text-boxes they have entered into the system.
 
 -   **Sign-up Button:** This is the button that users who will use the
-    > system for the first time can use to create a new account if there
-    > is no account created in this system. In this way, they will be
-    > able to create a special session for themselves and use them in
-    > their login information.
+     system for the first time can use to create a new account if there
+     is no account created in this system. In this way, they will be
+     able to create a special session for themselves and use them in
+     their login information.
 
 -   **System Response:**The system will be tested for its responsiveness
-    > to user actions and inputs. The user will perform various actions
-    > on the system such as clicking buttons and entering text. The
-    > system should respond to the actions in a timely manner.After the
-    > user clicks the button, the system should respond in the
-    > appropriate time frame.
+     to user actions and inputs. The user will perform various actions
+     on the system such as clicking buttons and entering text. The
+     system should respond to the actions in a timely manner.After the
+     user clicks the button, the system should respond in the
+     appropriate time frame.
 
     1.  ## Speech Page (SP)
 
 > The Speech Upload Page is designed to allow users to upload audio
-> files to be processed by an AI system. The page includes a "Submit"
-> button that initiates the upload process.
+ files to be processed by an AI system. The page includes a "Submit"
+ button that initiates the upload process.
 
 -   **Audio file import:**
 
 > When the user clicks on the "Upload Audio" button on the main page of
-> the system, he will be able to select an audio file to be uploaded by
-> clicking on the "Choose File" button. Once the user selects the file
-> and clicks on the "Open" button, the system should start uploading the
-> file. Once the upload is complete, the system should display a success
-> message. The user should then verify that the uploaded audio file is
-> correct.
+ the system, he will be able to select an audio file to be uploaded by
+ clicking on the "Choose File" button. Once the user selects the file
+ and clicks on the "Open" button, the system should start uploading the
+ file. Once the upload is complete, the system should display a success
+ message. The user should then verify that the uploaded audio file is
+ correct.
 
 -   **Speech emotion recognition:**
 
 > The user will provide an appropriate audio file for the test and load
-> it into the system. The user will then initiate the speech emotion
-> recognition test by clicking on the Submit button. The system should
-> process the audio file and display the recognized emotion. The user
-> should verify that the recognized emotion is correct.
+ it into the system. The user will then initiate the speech emotion
+ recognition test by clicking on the Submit button. The system should
+ process the audio file and display the recognized emotion. The user
+ should verify that the recognized emotion is correct.
 
 -   **Submit button functionality:**
 
 > The user will provide an appropriate audio file for the test and load
-> it into the system. The user will then click on the Submit button to
-> initiate the speech emotion recognition test. The system should
-> process the audio file and display the recognized emotion. The user
-> should verify that the Submit button initiates the test as expected.
+ it into the system. The user will then click on the Submit button to
+ initiate the speech emotion recognition test. The system should
+ process the audio file and display the recognized emotion. The user
+ should verify that the Submit button initiates the test as expected.
 
 -   **Error handling:**
 
 > The system will be tested for its ability to handle errors such as
-> incorrect file format or upload failure. In case the user attempts to
-> upload a file with an incorrect format, the system should display an
-> error message and cancel the upload process. If the user interrupts
-> the upload process before it is completed, the system should display
-> an error message and cancel the upload process.
+ incorrect file format or upload failure. In case the user attempts to
+ upload a file with an incorrect format, the system should display an
+ error message and cancel the upload process. If the user interrupts
+ the upload process before it is completed, the system should display
+ an error message and cancel the upload process.
 
 -   **System responsiveness**:
 
 > The system will be tested for its responsiveness to user actions and
-> inputs. The user will perform various actions on the system such as
-> clicking buttons and entering text. The system should respond to the
-> actions in a timely manner. The system's ability to handle multiple
-> user inputs simultaneously will also be tested.
+ inputs. The user will perform various actions on the system such as
+ clicking buttons and entering text. The system should respond to the
+ actions in a timely manner. The system's ability to handle multiple
+ user inputs simultaneously will also be tested.
 
 ## Text Page (TP)
 
@@ -395,28 +395,28 @@ includes a "Submit" button that starts the upload process. Detailed
 explanation is given below.
 
 -   **Upload Text:** When the user comes to the Text Page, user must
-    > enter the text user wants to know the feeling in the relevant
-    > field.
+     enter the text user wants to know the feeling in the relevant
+     field.
 
 -   **Text Emotion Recognition:** The user will provide a suitable text
-    > input for the test. The user will then click the Submit button to
-    > initiate the emotion recognition test from the text. The system
-    > should process the text and show the recognized emotion. The user
-    > must verify that the recognized emotion is correct.
+     input for the test. The user will then click the Submit button to
+     initiate the emotion recognition test from the text. The system
+     should process the text and show the recognized emotion. The user
+     must verify that the recognized emotion is correct.
 
 -   **Submit Button:** The user will provide a suitable text input for
-    > the test. The user will then click the Submit button to initiate
-    > the emotion recognition test from the text. The system should
-    > process the text and show the recognized emotion. The user should
-    > verify that the Submit button initiates the test as expected.
+     the test. The user will then click the Submit button to initiate
+     the emotion recognition test from the text. The system should
+     process the text and show the recognized emotion. The user should
+     verify that the Submit button initiates the test as expected.
 
 <!-- -->
 
 -   **System Response:** The system will be tested for its
-    > responsiveness to user actions and inputs. The user will perform
-    > various actions on the system, such as clicking buttons and
-    > entering text. The system is expected to respond to the actions in
-    > a timely and accurate manner as described above.
+     responsiveness to user actions and inputs. The user will perform
+     various actions on the system, such as clicking buttons and
+     entering text. The system is expected to respond to the actions in
+     a timely and accurate manner as described above.
 
     1.  ## Result Page (RP)
 
@@ -424,16 +424,16 @@ The result page, which is the last part of the project, consists of
 three parts.
 
 -   **Select Box:** First of all, user tick the box according to whether
-    > you want to know the mood in the speech or in the text.then user
-    > press the evaluate button to see the result.
+     you want to know the mood in the speech or in the text.then user
+     press the evaluate button to see the result.
 
 -   **Result Table:** Secondly, in the result table, the intensity of
-    > emotion in the voice or text selected as a result of the
-    > evaluation is shown to the user as a percentage.
+     emotion in the voice or text selected as a result of the
+     evaluation is shown to the user as a percentage.
 
 -   **Result:** Finally, the mood with the highest percentage is
-    > selected and displayed to the user on the result screen along with
-    > the emoji.
+     selected and displayed to the user on the result screen along with
+     the emoji.
 
 6.  # DETAILED TEST CASES
 
