@@ -11,55 +11,55 @@
 
 # Table of Contents
 
-[1. INTRODUCTION 1](#introduction)
+[1. INTRODUCTION ](#introduction)
 
-> [1.1 Version Control 1](#version-control)
+> [1.1 Version Control ](#version-control)
 >
-> [1.2 Overview 1](#overview)
+> [1.2 Overview ](#overview)
 >
-> [1.3 Scope 1](#scope)
+> [1.3 Scope ](#scope)
 >
-> [1.4 Terminology 1](#terminology)
+> [1.4 Terminology ](#terminology)
 
-[2. FEATURES TO BE TESTED 2](#features-to-be-tested)
+[2. FEATURES TO BE TESTED ](#features-to-be-tested)
 
-[3. FEATURES NOT TO BE TESTED 3](#features-not-to-be-tested)
+[3. FEATURES NOT TO BE TESTED ](#features-not-to-be-tested)
 
-[4. EXIT CRITERIA 4](#exit-criteria)
+[4. EXIT CRITERIA ](#exit-criteria)
 
-[5. TEST DESIGN SPECIFICATIONS 4](#test-design-specifications)
+[5. TEST DESIGN SPECIFICATIONS ](#test-design-specifications)
 
-> [5.1 Graphical User Interface (GUI) 4](#graphical-user-interface-gui)
+> [5.1 Graphical User Interface (GUI) ](#graphical-user-interface-gui)
 >
-> [5.2 Home Page (HP) 4](#home-page-hp)
+> [5.2 Home Page (HP) ](#home-page-hp)
 >
-> [5.3 Login Page (LP) 5](#login-page-lp)
+> [5.3 Login Page (LP) ](#login-page-lp)
 >
-> [5.4 Speech Page (SP) 5](#speech-page-sp)
+> [5.4 Speech Page (SP) ](#speech-page-sp)
 >
-> [5.5 Text Page (TP) 6](#text-page-tp)
+> [5.5 Text Page (TP) ](#text-page-tp)
 >
-> [5.6 Result Page (RP) 7](#result-page-rp)
+> [5.6 Result Page (RP) ](#result-page-rp)
 
-[6. DETAILED TEST CASES 8](#detailed-test-cases)
+[6. DETAILED TEST CASES ](#detailed-test-cases)
 
-> [6.1 Home Page 8](#home-page)
+> [6.1 Home Page ](#home-page)
 >
-> [6.2 Login Page 8](#login-page)
+> [6.2 Login Page ](#login-page)
 >
-> [6.3 Speech Page 9](#speech-page)
+> [6.3 Speech Page ](#speech-page)
 >
-> [6.4 Speech Page 10](#speech-page-1)
+> [6.4 Speech Page ](#speech-page-1)
 >
-> [6.5 Speech Page 11](#speech-page-2)
+> [6.5 Speech Page ](#speech-page-2)
 >
-> [6.6 Text Page 11](#text-page)
+> [6.6 Text Page ](#text-page)
 >
-> [6.7 Text Page 12](#text-page-1)
+> [6.7 Text Page ](#text-page-1)
 >
-> [6.8 Result Page 13](#result-page)
+> [6.8 Result Page ](#result-page)
 
-[7. REFERENCES 13](#references)
+[7. REFERENCES ](#references)
 
 1.  # INTRODUCTION
 
@@ -112,7 +112,7 @@
 | SER         | Speech Emotion Recognition |
 | UAT         | User Acceptance Test       |
 
-1.  # FEATURES TO BE TESTED
+2.  # FEATURES TO BE TESTED
 
 
 > This section lists and gives a brief description of all the major
