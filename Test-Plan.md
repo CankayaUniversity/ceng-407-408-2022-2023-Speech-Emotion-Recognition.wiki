@@ -62,6 +62,7 @@
 [7. REFERENCES 13](#references)
 
 1.  # INTRODUCTION
+
 ## 1.1 Version Control
     
 
@@ -111,7 +112,8 @@
 | SER         | Speech Emotion Recognition |
 | UAT         | User Acceptance Test       |
 
-# FEATURES TO BE TESTED
+1.  # FEATURES TO BE TESTED
+
 
 > This section lists and gives a brief description of all the major
 > features to be tested. For each major feature there will be a Test
