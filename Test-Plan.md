@@ -456,6 +456,11 @@ three parts.
 | **Estimated Time Needed** | 1 Minutes                                                          |
 | **Dependency**            | Pre-registration in the system                                     |
 | **Setup**                 | Having the email and password used when creating a linked account. |
+| **Procedure**             | Go to login page.                                                  |
+|                           | Enter a valid email addresses.                                     |
+|                           | Enter the valid password for this user.                            |
+|                           |Click on the “Login” button.                                        |
+|                           |See if the login is successful and you are redirected to the home page|
 | **Cleanup**               | Logout                                                             |
 
 ## 6.3 Speech Page
