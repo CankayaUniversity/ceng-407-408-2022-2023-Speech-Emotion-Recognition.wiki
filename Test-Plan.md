@@ -2,13 +2,13 @@
 
 [1. INTRODUCTION 1](#introduction)
 
-> [1.1 Version Control 1](#version-control)
->
-> [1.2 Overview 1](#overview)
->
-> [1.3 Scope 1](#scope)
->
-> [1.4 Terminology 1](#terminology)
+[1.1 Version Control 1](#version-control)
+
+[1.2 Overview 1](#overview)
+
+[1.3 Scope 1](#scope)
+
+[1.4 Terminology 1](#terminology)
 
 [2. FEATURES TO BE TESTED 2](#features-to-be-tested)
 
