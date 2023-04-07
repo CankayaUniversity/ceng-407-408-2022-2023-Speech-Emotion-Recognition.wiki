@@ -62,14 +62,14 @@
 [7. REFERENCES 13](#references)
 
 1.  # INTRODUCTION
-
-    1.1  ## Version Control
+## 1.1 Version Control
+    
 
 | **Version No** | **Description of Changes** | **Date**    |
 |----------------|----------------------------|-------------|
 | 1.0            | First Version              | Apr 7, 2023 |
 
-  1.2  ## Overview
+## 1.2 Overview
 
 > This test plan covers testing the features and functionality of the
 > Speech Emotion Recognition system. The scope of testing includes
@@ -82,7 +82,7 @@
 > system with various operating systems and web browsers will also be
 > tested.
 
-## 1.2 Scope
+## 1.3 Scope
 
 > This test plan covers the testing of the Speech Emotion Recognition
 > system's features and functionalities as well as the corresponding
