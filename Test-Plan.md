@@ -206,7 +206,7 @@
 -   **System Response:** This feature tests the system's responsiveness
      to user actions and inputs.
 
-# FEATURES NOT TO BE TESTED
+# 3.   FEATURES NOT TO BE TESTED
 
 -   **User interface design and layout:** This includes the visual
      design of the application, such as the color scheme, layout, and
@@ -231,7 +231,7 @@
      Security testing requires specialized skills and tools and should
      be conducted separately.
 
-# EXIT CRITERIA
+# 4.   EXIT CRITERIA
 
 -   95% of the test cases are executed.
 
