@@ -142,7 +142,7 @@
 -   **System Response:** This feature tests the responsiveness of the
      SER system to user actions and inputs.
 
-**2.2 Login Page**
+## 2.2 Login Page
 
 -   **Email Textbox Functionality:** It is the field where a valid email
      account that users have used actively before is entered in order
@@ -162,7 +162,7 @@
 -   **System Response:** This feature tests the responsiveness of the
      system to user actions and inputs.
 
-**2.3 Speech Page**
+## 2.3 Speech Page
 
 -   **Audio file import:** This feature ensures that the system
      successfully imports an audio file by loading it to the system.
@@ -181,7 +181,7 @@
 -   **System responsiveness:** This feature tests the responsiveness of
      the system to user actions and inputs.
 
-**2.4 Text Page**
+## 2.4 Text Page
 
 -   **Upload Text:** This feature allows the system to successfully
      import a text by uploading it to the system.
@@ -196,7 +196,7 @@
 -   **System Response:** This feature tests the system's responsiveness
      to user actions and inputs.
 
-**2.5 Result Page**
+## 2.5 Result Page
 
 -   **Select Button:** This feature allows the user to choose what type
      of evaluation (speech/text).
@@ -781,3 +781,6 @@ three parts.
 1.  CENG407_GroupXX_SRS_V1.0, December, 2022
 
 2.  CENG407_GroupXX_SDD_V1.0, December, 2022
+
+# PDF
+[Speech_Emotion_Recognition_Test_Plan.pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/files/11179327/Speech_Emotion_Recognition_Test_Plan.pdf)
