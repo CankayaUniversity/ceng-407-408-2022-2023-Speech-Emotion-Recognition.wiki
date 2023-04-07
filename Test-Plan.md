@@ -122,89 +122,89 @@
 **2.1 Home Page**
 
 -   **Speech Button Functionality:** The feature of this button tests
-    > whether the user has been successfully transferred to the "Speech
-    > Page".
+     whether the user has been successfully transferred to the "Speech
+     Page".
 
 <!-- -->
 
 -   **Text Button Functionality:** The feature of this button tests
-    > whether the user has been successfully transferred to the "Text
-    > Page" section.
+     whether the user has been successfully transferred to the "Text
+     Page" section.
 
 <!-- -->
 
 -   **Speech and Text Emotion Recognition:** This button will redirect
-    > you to the homepage of the Speech Emotion Recognition system.
+     you to the homepage of the Speech Emotion Recognition system.
 
 <!-- -->
 
 -   **System Response:** This feature tests the responsiveness of the
-    > SER system to user actions and inputs.
+     SER system to user actions and inputs.
 
 **2.2 Login Page**
 
 -   **Email Textbox Functionality:** It is the field where a valid email
-    > account that users have used actively before is entered in order
-    > to log in to the system.
+     account that users have used actively before is entered in order
+     to log in to the system.
 
 -   **Password Textbox Functionality:** It is the place for users to
-    > enter their passwords that match the email they entered while
-    > registering to the system so that they can log in to the system.
+    enter their passwords that match the email they entered while
+     registering to the system so that they can log in to the system.
 
 -   **Sign-up Button Functionality:** It is a button that users who will
-    > use the system for the first time can use to create a new account
-    > if there is no account created in this system.
+     use the system for the first time can use to create a new account
+     if there is no account created in this system.
 
 -   **Speech and Text Emotion Recognition:** This button will redirect
-    > you to the homepage of the Speech Emotion Recognition system.
+     you to the homepage of the Speech Emotion Recognition system.
 
 -   **System Response:** This feature tests the responsiveness of the
-    > system to user actions and inputs.
+     system to user actions and inputs.
 
 **2.3 Speech Page**
 
 -   **Audio file import:** This feature ensures that the system
-    > successfully imports an audio file by loading it to the system.
+     successfully imports an audio file by loading it to the system.
 
 -   **Speech emotion recognition:** This feature tests the accuracy of
-    > the system's ability to recognize different emotions in a given
-    > audio file.
+     the system's ability to recognize different emotions in a given
+     audio file.
 
 -   **Submit button functionality:** This feature tests the
-    > functionality of the Submit button by verifying that it properly
-    > initiates the speech emotion recognition test.
+     functionality of the Submit button by verifying that it properly
+     initiates the speech emotion recognition test.
 
 -   **Error handling:** This feature tests how the system handles
-    > errors, such as incorrect file format or upload failure.
+     errors, such as incorrect file format or upload failure.
 
 -   **System responsiveness:** This feature tests the responsiveness of
-    > the system to user actions and inputs.
+     the system to user actions and inputs.
 
 **2.4 Text Page**
 
 -   **Upload Text:** This feature allows the system to successfully
-    > import a text by uploading it to the system.
+     import a text by uploading it to the system.
 
 -   **Text Emotion Recognition:** This feature tests the accuracy of the
-    > system's ability to recognize different emotions in a given text.
+     system's ability to recognize different emotions in a given text.
 
 -   **Submit Button:** This feature tests the functionality of the
-    > Submit button by verifying that it properly initiates the text
-    > emotion recognition test.
+     Submit button by verifying that it properly initiates the text
+     emotion recognition test.
 
 -   **System Response:** This feature tests the system's responsiveness
-    > to user actions and inputs.
+     to user actions and inputs.
 
 **2.5 Result Page**
 
 -   **Select Button:** This feature allows the user to choose what type
-    > of evaluation (speech/text).
+     of evaluation (speech/text).
 
 -   **Evaluate Button:** This feature allows the user to evaluate the
-    > mood of the selected genre.
+     mood of the selected genre.
 
 -   **System Response:** This feature tests the system's responsiveness
-    > to user actions and inputs.
+     to user actions and inputs.
 
 # FEATURES NOT TO BE TESTED
 
