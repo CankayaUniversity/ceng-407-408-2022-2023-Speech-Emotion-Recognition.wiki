@@ -43,15 +43,13 @@
 > [3.2 Architecture Design of Speech Emotion
 > Recognition](#architecture-design-of-speech-emotion-recognition) 
 >
-> [3.2.1 Profile Management](#profile-management) 
+> [3.2.1 Main Page](#main-page) 
 >
-> [3.2.2 Main Page](#main-page) 
+> [3.2.2 Speech Page](#speech-page) 
 >
-> [3.2.3 Speech Page](#speech-page) 
+> [3.2.3 Text Page](#text-page) 
 >
-> [3.2.4 Text Page](#text-page) 
->
-> [3.2.5 Result Page](#result-page) 
+> [3.2.4 Result Page](#result-page) 
 >
 > [3.3 Activity Diagram](#activity-diagram) 
 
