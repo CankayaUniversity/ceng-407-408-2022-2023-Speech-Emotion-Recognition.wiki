@@ -32,31 +32,27 @@
 >
 > [5.2 Home Page (HP) ](#home-page-hp)
 >
-> [5.3 Login Page (LP) ](#login-page-lp)
+> [5.3 Speech Page (SP) ](#speech-page-sp)
 >
-> [5.4 Speech Page (SP) ](#speech-page-sp)
+> [5.4 Text Page (TP) ](#text-page-tp)
 >
-> [5.5 Text Page (TP) ](#text-page-tp)
->
-> [5.6 Result Page (RP) ](#result-page-rp)
+> [5.5 Result Page (RP) ](#result-page-rp)
 
 [6. DETAILED TEST CASES ](#detailed-test-cases)
 
 > [6.1 Home Page ](#home-page)
 >
-> [6.2 Login Page ](#login-page)
+> [6.2 Speech Page ](#speech-page)
 >
-> [6.3 Speech Page ](#speech-page)
+> [6.3 Speech Page ](#speech-page-1)
 >
-> [6.4 Speech Page ](#speech-page-1)
+> [6.4 Speech Page ](#speech-page-2)
 >
-> [6.5 Speech Page ](#speech-page-2)
+> [6.5 Text Page ](#text-page)
 >
-> [6.6 Text Page ](#text-page)
+> [6.6 Text Page ](#text-page-1)
 >
-> [6.7 Text Page ](#text-page-1)
->
-> [6.8 Result Page ](#result-page)
+> [6.7 Result Page ](#result-page)
 
 [7. REFERENCES ](#references)
 
@@ -104,7 +100,6 @@
 | TDS         | Test Design Specification  |
 | GUI         | Graphical User Interface   |
 | HP          | Home Page                  |
-| LG          | Login Page                 |
 | SP          | Speech Page                |
 | TP          | Text Page                  |
 | RP          | Result Page                |
@@ -141,27 +136,7 @@
 -   **System Response:** This feature tests the responsiveness of the
      SER system to user actions and inputs.
 
-## 2.2 Login Page
-
--   **Email Textbox Functionality:** It is the field where a valid email
-     account that users have used actively before is entered in order
-     to log in to the system.
-
--   **Password Textbox Functionality:** It is the place for users to
-    enter their passwords that match the email they entered while
-     registering to the system so that they can log in to the system.
-
--   **Sign-up Button Functionality:** It is a button that users who will
-     use the system for the first time can use to create a new account
-     if there is no account created in this system.
-
--   **Speech and Text Emotion Recognition:** This button will redirect
-     you to the homepage of the Speech Emotion Recognition system.
-
--   **System Response:** This feature tests the responsiveness of the
-     system to user actions and inputs.
-
-## 2.3 Speech Page
+## 2.2 Speech Page
 
 -   **Audio file import:** This feature ensures that the system
      successfully imports an audio file by loading it to the system.
@@ -180,7 +155,7 @@
 -   **System responsiveness:** This feature tests the responsiveness of
      the system to user actions and inputs.
 
-## 2.4 Text Page
+## 2.3 Text Page
 
 -   **Upload Text:** This feature allows the system to successfully
      import a text by uploading it to the system.
@@ -195,7 +170,7 @@
 -   **System Response:** This feature tests the system's responsiveness
      to user actions and inputs.
 
-## 2.5 Result Page
+## 2.4 Result Page
 
 -   **Select Button:** This feature allows the user to choose what type
      of evaluation (speech/text).
@@ -255,20 +230,18 @@
 
 ## 5.2 Home Page (HP)
 
-> The home page is the first page that the user encounters. When Speech
- logs into the emotion recognition system, he will see this page. This
- page basically offers the user 2 options. The user can first log in
- from the "Log in" section and then go to the relevant page by
- selecting the "Text" section or the "Speech" section.
+> The home page is the first page that the user encounters when accessing 
+the emotion recognition system. This page offers the user 2 options. 
+The user can go to the relevant page by selecting either the “Text” section 
+or the “Speech” section.
 
--   **Speech and Text Emotion Recognition:** This page, which is the
-     first and home page of the SER system, is the first page that the
-     user encounters. On this page, the user must first log into his
-     account by clicking the "Log in" button. After logging into his
-     account, he can return to the main page and click on one of the
-     "Speech" or "Text" buttons. After this process, the SER system
-     will provide a return that the user is directed to the relevant
-     page according to his choice.
+-   **Speech and Text Emotion Recognition:** This page serves as the 
+first and home page of the SER system, where users initially land. 
+As there is no login system assumed, users can directly access the 
+main page. On this page, users can choose between the "Speech" or "Text" 
+buttons. Selecting either option will direct the user to the corresponding
+page within the SER system, providing the relevant functionality based on 
+their choice.
 
 <!-- -->
 
@@ -293,52 +266,7 @@
      respond in the appropriate time frame. The system will only rely
      on one click in case of multiple button clicks.
 
-## 5.3 Login Page (LP)
-
-> If you do not have an account, you will be directed to the signup
- page. If a user has been registered before, the system is entered by
- entering the email and password data. If the same user is to log in
- with an email, the information comes pre-filled.
-
--   **Email Textbox:** People who want to use the system must register
-     in advance. Filling in the e-mail address they entered while
-     creating the registration is used in this section. It is the field
-     where a valid email account that users used actively before to log
-     in to the system is entered. This allows people to log into their
-     accounts.
-
--   **Password Textbox:** People who do not have an account in the
-     system have to create a password associated with their email
-     account when logging in to them. It is the place where users enter
-     their passwords that match the email they entered while
-     registering to the system in order to log in to the system. In
-     this way, they can log into the system with matching emails and
-     passwords.
-
--   **Remember Me Chechk-box:** Individuals who have created an account
-     in the system have an email address and a password. This button
-     saves the email and password information that users need to enter
-     each time they log in to the system, and prevents them from
-     re-logging in each time.
-
--   **Login Button:** It is the confirmation button that the users have
-     to press in order to enter the system after the email and password
-     text-boxes they have entered into the system.
-
--   **Sign-up Button:** This is the button that users who will use the
-     system for the first time can use to create a new account if there
-     is no account created in this system. In this way, they will be
-     able to create a special session for themselves and use them in
-     their login information.
-
--   **System Response:** The system will be tested for its responsiveness
-     to user actions and inputs. The user will perform various actions
-     on the system such as clicking buttons and entering text. The
-     system should respond to the actions in a timely manner.After the
-     user clicks the button, the system should respond in the
-     appropriate time frame.
-
-## 5.4 Speech Page (SP)
+## 5.3 Speech Page (SP)
    
 
 > The Speech Upload Page is designed to allow users to upload audio
@@ -378,7 +306,7 @@
  actions in a timely manner. The system's ability to handle multiple
  user inputs simultaneously will also be tested.
 
-## 5.5 Text Page (TP)
+## 5.4 Text Page (TP)
 
 > The Text Upload Page allows users to enter text to be processed by an
 artificial intelligence system and detect their emotions. The page
@@ -409,7 +337,7 @@ explanation is given below.
      entering text. The system is expected to respond to the actions in
      a timely and accurate manner as described above.
 
-## 5.6 Result Page (RP)
+## 5.5 Result Page (RP)
     
 
 > The result page, which is the last part of the project, consists of
@@ -439,31 +367,13 @@ three parts.
 | **Priority**              | Medium.                                                                                 |
 | **Estimated Time Needed** | 1 Minutes                                                                               |
 | **Dependency**            | Have a user created before and registered in the SER system.                            |
-| **Setup**                 | Logging into the SER system website and logging into the system with user information.  |
+| **Setup**                 | Open SER system website.                                                                |
 | **Procedure**             | Go to Home page.                                                                        |
 |                           | Select one of the "Text" or "Speech" buttons and click                                  |
 |                           | Wait for the SER system to redirect to the relevant page and observe.                   |
-| **Cleanup**               | Log out of the SER system.                                                              |
+| **Cleanup**               | Out out of the SER system.                                                              |
 
-## 6.2 Login Page
-
-
-| **Test Scenario**         | Login button                                                       |
-|---------------------------|--------------------------------------------------------------------|
-| **Purpose**               | Provides system login and use                                      |
-| **Requirements**          | Valid email address and password                                   |
-| **Priority**              | High.                                                              |
-| **Estimated Time Needed** | 1 Minutes                                                          |
-| **Dependency**            | Pre-registration in the system                                     |
-| **Setup**                 | Having the email and password used when creating a linked account. |
-| **Procedure**             | Go to login page.                                                  |
-|                           | Enter a valid email addresses.                                     |
-|                           | Enter the valid password for this user.                            |
-|                           |Click on the “Login” button.                                        |
-|                           |See if the login is successful and you are redirected to the home page|
-| **Cleanup**               | Logout                                                             |
-
-## 6.3 Speech Page
+## 6.2 Speech Page
 
 
 <table>
@@ -538,7 +448,7 @@ three parts.
 </tbody>
 </table>
 
-## 6.4 Speech Page
+## 6.3 Speech Page
 
 <table>
 <colgroup>
@@ -614,7 +524,7 @@ three parts.
 
 ## 
 
-## 6.5 Speech Page
+## 6.4 Speech Page
 
 <table>
 <colgroup>
@@ -680,7 +590,7 @@ three parts.
 </tbody>
 </table>
 
-## 6.6 Text Page
+## 6.5 Text Page
 
 
 | **Test Scenario**         | Upload Text                                                                       |
@@ -696,7 +606,7 @@ three parts.
 |                           | Click on the “Submit” button.                                                     |
 | **Cleanup**               | Delete the text.                                                                  |
 
-## 6.7 Text Page
+## 6.6 Text Page
 
 | **Test Scenario**         | Submit Button                                                                                                        |
 |---------------------------|----------------------------------------------------------------------------------------------------------------------|
@@ -716,7 +626,7 @@ three parts.
 ## 
 
 
-## 6.8 Result Page
+## 6.7 Result Page
 
 <table>
 <colgroup>
