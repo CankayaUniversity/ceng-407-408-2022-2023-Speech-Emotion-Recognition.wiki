@@ -771,5 +771,5 @@ three parts.
   [2]CENG407_GroupXX_SDD_V1.0, December, 2022
 
 # PDF
-[Speech_Emotion_Recognition_Test_Plan .pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/files/11179430/Speech_Emotion_Recognition_Test_Plan.2.pdf)
+[Speech_Emotion_Recognition_Test_Plan .pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/blob/main/documents/Speech_Emotion_Recognition_Test_Plan.pdf)
 
