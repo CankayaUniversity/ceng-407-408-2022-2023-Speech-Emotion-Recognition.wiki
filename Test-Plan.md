@@ -54,8 +54,9 @@
 >
 > [6.7 Result Page ](#result-page)
 
-[7. REFERENCES ](#references)
+[7. RESULTS ](#results)
 
+[8. REFERENCES ](#references)
 # 1.   INTRODUCTION
 
 ## 1.1 Version Control
@@ -409,7 +410,7 @@ three parts.
 </tr>
 <tr class="header">
 <th><strong>Setup</strong></th>
-<th>Open the system and provide the necessary login information.</th>
+<th>Open the system.</th>
 </tr>
 <tr class="odd">
 <th rowspan="7"><strong>Procedure</strong></th>
@@ -438,7 +439,7 @@ three parts.
 <th>Delete any temporary files generated during the upload process. This will help free up disk space and keep the file system clean.</th>
 </tr>
 <tr class="odd">
-<th>If the user logged into the system, log them out to ensure the security of their account.</th>
+<th>Delete any temporary files generated during the upload process. This will help free up disk space and keep the file system clean.</th>
 </tr>
 <tr class="header">
 <th>Close the system.</th>
@@ -483,7 +484,7 @@ three parts.
 </tr>
 <tr class="header">
 <th><strong>Setup</strong></th>
-<th>Open the system and provide the necessary login information.</th>
+<th>Open the system.</th>
 </tr>
 <tr class="odd">
 <th rowspan="7"><strong>Procedure</strong></th>
@@ -515,7 +516,6 @@ three parts.
 <th>Clear the cache and browser history to ensure the test does not interfere with future tests.</th>
 </tr>
 <tr class="header">
-<th>Ensure that all relevant log files and test results are properly documented and saved for future reference.</th>
 </tr>
 </thead>
 <tbody>
@@ -559,7 +559,7 @@ three parts.
 </tr>
 <tr class="header">
 <th><strong>Setup</strong></th>
-<th><p>Open the system and provide the necessary login information.</p>
+<th><p>Open the system.</p>
 <p>Successful completion of the Audio File Import test scenario.</p></th>
 </tr>
 <tr class="odd">
@@ -599,8 +599,8 @@ three parts.
 | **Requirements**          | An appropriate text for the test.                                                 |
 | **Priority**              | High.                                                                             |
 | **Estimated Time Needed** | 5 Minutes                                                                         |
-| **Dependency**            | Login Page test cases should pass                                                 |
-| **Setup**                 | Open the system and provide the necessary login information.                      |
+| **Dependency**            | No dependency                                                                     |
+| **Setup**                 | Open the system.                                                                  |
 | **Procedure**             | Go to Text Upload Page.                                                           |
 |                           | Enter a text.                                                                     |
 |                           | Click on the “Submit” button.                                                     |
@@ -615,7 +615,7 @@ three parts.
 | **Priority**              | High.                                                                                                                |
 | **Estimated Time Needed** | 5 Minutes                                                                                                            |
 | **Dependency**            | Text Page test cases should pass                                                                                     |
-| **Setup**                 | Open the system and provide the necessary login information.                                                         |
+| **Setup**                 | Open the system.                                                                                                     |
 | **Procedure**             | Go to Text Upload Page.                                                                                              |
 |                           | Enter a text.                                                                                                        |
 |                           | Click on the “Submit” button.                                                                                        |
@@ -660,12 +660,12 @@ three parts.
 </tr>
 <tr class="header">
 <th><strong>Setup</strong></th>
-<th><p>Open the system and provide the necessary login information.</p>
+<th><p>Open the system.</p>
 <p>Successful completion of the Audio File Import test scenario.</p></th>
 </tr>
 <tr class="odd">
 <th rowspan="5"><strong>Procedure</strong></th>
-<th>1- Go to result page.</th>
+<th>1- Go result page.</th>
 </tr>
 <tr class="header">
 <th><strong>2-</strong> Select the speech or text.</th>
@@ -681,16 +681,90 @@ three parts.
 </tr>
 <tr class="header">
 <th><strong>Cleanup</strong></th>
-<th>Logout</th>
+<th>Delete any temporary files generated during the upload process. This will help free up disk space and keep the file system clean.</th>
 </tr>
 </thead>
 <tbody>
 </tbody>
 </table>
 
-## 
+## 7 Results
+<table>
+  <tr>
+    <th>Method</th>
+    <th>Dataset</th>
+    <th>Emotions</th>
+    <th>Technique</th>
+    <th>Accuracy</th>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>RAVDEES</td>
+    <td>Angry – Disgust – Fear – Happy – Neutral – Sad</td>
+    <td>SVM + ANN</td>
+    <td>%99</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Excited – Frustration – Happy – Neutral – Sad</td>
+    <td>SVM + ANN</td>
+    <td>%42</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP + RAVDEES</td>
+    <td>Angry – Excited – Frustration – Happy – Neutral – Sad</td>
+    <td>SVM + ANN</td>
+    <td>%54</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Excited – Frustration – Happy – Neutral – Sad</td>
+    <td>ANN</td>
+    <td>%33</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Disgust – Fear – Happy – Neutral – Sad</td>
+    <td>CNN + RESNET</td>
+    <td>%30</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Disgust – Fear – Happy – Neutral – Sad</td>
+    <td>CNN + RESNET + ALEXNET</td>
+    <td>%24</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Speech</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Disgust – Fear – Happy – Neutral – Sad</td>
+    <td>DNN + CRNN</td>
+    <td>%32</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Text</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Excited – Frustration – Happy – Neutral – Sad – Fear - Disgust</td>
+    <td>BERT + ANN</td>
+    <td>%26</td>
+  </tr>
+  <tr>
+    <td>Emotion Recognition with Text</td>
+    <td>IEMOCAP</td>
+    <td>Angry – Excited – Frustration – Happy – Neutral – Sad</td>
+    <td>BERT + ANN</td>
+    <td>%82</td>
+  </tr>
+</table>
 
-# REFERENCES
+
+
+## 8R EFERENCES
 
   [1]CENG407_GroupXX_SRS_V1.0, December, 2022
 
