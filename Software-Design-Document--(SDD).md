@@ -95,35 +95,21 @@
 
 ## 1.1 Purpose 
 
-The purpose of this Software Design Document (SDD) is explaining the
-system which is called audio-visual emotional recognition. This
-system\'s goal to provide recognition of emotions from speech and text.
+The purpose of this Software Design Document (SDD) is explaining the system which is called audio-visual emotional recognition. This system's goal to provide recognition of emotions from speech and text.
 
-We define the SER system as a collection of methodologies that process
-and classify speech signals to detect embedded emotions. Such systems
-can be used in speech analytics with interactive visitor agents, as
-well as in a variety of operational areas. In this study, we try to
-determine the underlying emotions(happy, sad, angry,neutral) of recorded
-speech by examining the acoustic properties of the auditory data of
-the recordings.
+We define the SER system as a collection of methodologies that process and classify speech signals to detect embedded emotions. Such systems can be used in speech analytics with interactive visitor agents, as well as in a variety of operational areas. In this study, we try to determine the underlying emotions(happy, sad, angry..) of recorded speech by examining the acoustic properties of the auditory data of the recordings.
+
 
 ## 1.2 Scope 
 
-Emotions are an integral part of human behavior and an inherited
-characteristic of all modes of communication.
+Emotions are an integral part of human behavior and an inherited characteristic of all modes of communication.
 
-We thought of your experience reading detecting different emotions
-which makes us more rational and understanding. However, while
-machines can easily understand text, audio, or video information, they
-are still far behind in accessing the depth of content.
+We thought of your experience reading detecting different emotions which makes us more rational and understanding. However, while machines can easily understand text, audio, or video information, they are still far behind in accessing the depth of content.
 
-Additionally, voice sentiment analysis has many applications in
-various fields such as healthcare, banking, defense, call center and IT.
+Additionally, voice sentiment analysis has many applications in various fields such as healthcare, banking, defense, call center and IT.
 
-In this project, user will make the upload as a voice or text file or
-by taking a voice recording directly with the microphone, and the
-uploaded audio file and the recording will be the mood in the voice,
-and the uploaded text will be the mood analysis from the words used.
+In this project, user will make the upload as a voice or text file and the uploaded audio file and the recording will be the mood in the voice, and the uploaded text will be the mood analysis from the words used.
+
 
 ## 1.3 Glossary 
 
@@ -151,19 +137,12 @@ User | People who want to use application
 
 The remaining chapters and their contents are listed below.
 
-Section 2 is about design overview.Also include description of problem
-and technologies used. 
+Section 2 is an architectural design that describes the development stages of the project. Also included is a project system and architectural design class diagram that describes actors, exceptions, basic sequences, priorities, preconditions, and postconditions. Additionally, this section contains an activity diagram for the Scenario Generator.
 
-Section 3  is an architectural design that describes the development
-stages of the project. Also included is a project system and
-architectural design class diagram that describes actors, exceptions,
-basic sequences, priorities, preconditions, and postconditions.
-Additionally, this section contains an activity diagram for the
-Project.
+Section 3 is realization of the use case. This section presents and describes a block diagram of a system designed according to the use cases in the SRS document.
 
-Section 4 is about use case realization. This section showed 
-Brief Description of Figure 4 ,Frequently Asked Questions Design,
-Main Menu Design and Exit Design.
+Section 4 is about the environment. This section showed a sample frame of the environment from the prototype to illustrate the scenario.
+
 
 ## 1.5 Motivation 
 
@@ -267,71 +246,31 @@ create quality products in scheduled time
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
 
-![WorkPlan_SER](https://user-images.githubusercontent.com/116352884/201317980-96511928-0c5d-4997-bf0e-8de041dd8ee4.png)
+![Ekran görüntüsü 2023-06-08 183458](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/08952eeb-31ac-4fff-917b-0987a908fd19)
 
 > *Figure 1 Project Work Plan*
 
 ### 3.1.1 Class Diagram 
 
 
-![class diagram ee](https://user-images.githubusercontent.com/116352884/210102848-0454013d-8743-4e0a-a072-864456e31c24.png)
+![Başlıksız Diyagram drawio (2)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/a310cd61-f6e4-489e-b846-f1559e4175e1)
+
 
 
 > *Figure 2 Class Diagram of Speech Emotion Recognition Project*
 
-The figure (figure 2) above gives information about the connections
-and interactions within the system. SER (Speech Emotion Recognition)
-includes other classes, that is, all systems included in the project.
-The profile class represents all users using the system. The Text
-class expresses and contains the text written inside itself. In the
-Speech section, there is the audio file uploaded by the user. On the
-Questions page, there are brief information about the use of the
-system and questions about the use of this system. In the Speech
-emotion Recognition class, there are expressions containing the result
-of the text or audio file uploaded to the Speech Emotion Recognition
-system. In addition to these, the exact measurement or calculation
-given by the system is directly indicated with a percentile
-expression. However, there is also information about the content of
-the uploaded file.
+The figure (figure 2) above gives information about the connections and interactions within the system. SER (Speech Emotion Recognition) includes other classes, that is, all systems included in the project. The profile class represents all users using the system. The Text class expresses and contains the text written inside itself. In the Speech section, there is the audio file uploaded by the user. On the Questions page, there are brief information about the use of the system and questions about the use of this system. In the Speech emotion Recognition class, there are expressions containing the result of the text or audio file uploaded to the Speech Emotion Recognition system.
 
 ## 3.2 Architecture Design of Speech Emotion Recognition 
 
-### 3.2.1 Profile Management
 
-* **Summary**: This system is used by user. Users can register, login,
-upload files, run the system and exit from the system.
->
-* **Actor**: User
->
-* **Precondition**: User must log in to the Speech Emotion Recognition
-website.
->
-* **Basic Sequence:**
+### 3.2.1 Main Page
 
-> 1.  User must register if s/he doesn't have an account.
-
-> 2.  User shall login to the system by entering his/her username and
-    password.
-
-> 3.  The user can see the results of the files uploaded to the system in
-    the My Account section.
-
-> 4.  User can exit from the system by selecting exit button.
-
-* **Exception:** Database connection may be failed.
->
-* **Post Conditions:** None
->
-* **Priority:** Low
-
-### 3.2.2 Main Page
-
-* **Summary:** On the main page, the user can choose between the audio
-file loading screen or the page to enter text.
+* **Summary:** On the main page, the user can choose between the audio file loading screen or the page to enter text.
 >
 * **Actor:** User
 >
-* **Precondition:** User must be logged in.
+* **Precondition:** User must be open the system.
 >
 * **Basic Sequence:**
 
@@ -349,15 +288,13 @@ file loading screen or the page to enter text.
 >
 * **Priority:** Medium
 
-### 3.2.3 Speech Page
+### 3.2.2 Speech Page
 
-* **Summary:** User should upload the audio file that he wants to
-> analyze to the system.
+* **Summary:** User should upload the audio file that he wants to analyze to the system.
 >
 * **Actor:** User
 >
-* **Precondition:** User must be logged in and select \"Speech\" from
-the main page.
+* **Precondition:** User must be select "Speech" from the main page.
 >
 * **Basic Sequence:**
 
@@ -374,22 +311,21 @@ the main page.
 > 4.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page.
 
-* **Exception:** Database connection can be failed.
+* **Exception:** None.
 >
 * **Post Conditions:** After the file is uploaded and submitted, the
 system should process this file.
 >
 * **Priority:** High
 
-### 3.2.4 Text Page
+### 3.2.3 Text Page
 
 * **Summary:** The user should write the text that he wants to analyze
 into the system.
 >
 * **Actor:** User
 >
-* **Precondition:** User must be logged in and select \"Text\" from the
-main page.
+* **Precondition:** User must be select "Text" from the main page.
 >
 * **Basic Sequence:**
 
@@ -402,14 +338,14 @@ main page.
 > 3.  After pressing the \"Submit\" button, the system will redirect to
     the \"Result\" page
 
-* **Exception:** Database connection can be failed.
+* **Exception:** None.
 >
 * **Post Conditions:** After the text is written, the system must
 process it.
 >
 * **Priority:** High
 
-### 3.2.5 Result Page
+### 3.2.4 Result Page
 
 * **Summary:** The user will see the result of the text he has written
 on this page or the result of the audio file he has uploaded.
@@ -433,32 +369,26 @@ the file that he wants to be processed from the \"Speech\" section.
 
 > 4.  This result will be displayed to the user on the page with emojis.
 
-* **Exception:** Database connection can be failed.
+* **Exception:** None.
 >
 * **Post Conditions:** None
 >
 * **Priority:** High
 
 ## 3.3 Activity Diagram 
+![Başlıksız Diyagram drawio](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/e385fa30-de65-4c04-8318-f2fc3428aad0)
 
-![activity](https://user-images.githubusercontent.com/116352884/210103459-d35cb9c6-828a-42da-b410-dae8384d00a5.png)
+
 >
 > *Figure 3 Activity Diagram of SER*
 >
-*Figure 3* shows how the SER works as an activity diagram. The user
-will be able to use the SER system by following a simple way. First of
-all, the user must be logged in. After logging in, the user must
-decide whether he wants to do sentiment analysis with Text or Voice.
-After making this decision, the user should either upload an audio
-file or enter text by following the relevant section. After completing
-this process, he should go to the result page and evaluate the part he
-chose. After this process, the sound analysis will be completed and
-the result will be displayed.
+*Figure 3* shows how the SER works as an activity diagram. The user will be able to use the SER system by following a simple way. The user must decide whether he wants to do sentiment analysis with Text or Voice. After making this decision, the user should either upload an audio file or enter text by following the relevant section. After completing this process, he should go to the result page and evaluate the part he chose. After this process, the sound analysis will be completed and the result will be displayed.
 
 # 4.USE CASE REALIZATIONS 
 
 #  
-![usecase](https://user-images.githubusercontent.com/116352884/210103630-743b6d66-8772-4ba6-933f-304631b1965e.png)
+![Başlıksız Diyagram drawio (1)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/fb26295d-68c4-46f4-a121-327adf6e05b7)
+
 
 > *Figure 4 Project Components of Speech Emotion Recognition*
 
@@ -479,18 +409,11 @@ included.
 
 ### 4.1.2 Main Menu Design
 
-The Main Menu is designed to allow users to easily use the developed
-Speech Emotion Recognition software. The GUI consists of three main
-heads. These headings are Main Menu, Frequently Asked Questions and
-Exit. There are 2 subtitles in the Main Menu. These subheadings are
-Sign Up and Sign In. The user can register to the system, then log in
-and use it. Users can upload an audio file and learn emotions from
-this file. The user can also write an article and learn the emotion
-from that article.
+The Main Menu is designed to allow users to easily use the developed Speech Emotion Recognition software. The GUI consists of three main heads. These headings are Main Menu, Frequently Asked Questions and Exit. There are 2 subtitles in the Main Menu. These subheadings are “Speech” and “Text”. Users can upload an audio file and learn emotions from this file. The user can also write an article and learn the emotion from that article.
 
 ### 4.1.3 Exit Design
 
-The exit header is used to log off and log out of the software.
+The exit header is used to exit of the software.
 
 # 5. DETECTION
 
@@ -498,19 +421,9 @@ The exit header is used to log off and log out of the software.
 
 > *Figure 5 Project System Overview*
 
-In this project, the technique of receiving and processing voice data
-as input and emotion recognition with voice + text was used to create
-Speech Emotion Recognition.
+In this project, the technique of receiving and processing voice data as input and emotion recognition with voice + text was used to create Speech Emotion Recognition.
 >
-First, the input audio data is transferred to the database, as shown
-in \"Figure 5\". After the transfer to the database is completed, the
-data is taken as input by the algorithm. At this stage, sound and text
-are processed with separate features and extractions. In the next
-step, the data obtained from both speech and text are subjected to
-feature extraction. The features obtained as a result of this process
-are given to the Machine Learning algorithm. In the last stage, the
-data coming to the classification algorithm shows the emotion
-according to the happy, neutral, sad, angry and fear emotions.
+The data is taken as input by the algorithm. At this stage, sound and text are processed with separate features and extractions. In the next step, the data obtained from both speech and text are subjected to feature extraction. The features obtained as a result of this process are given to the Machine Learning algorithm. In the last stage, the data coming to the classification algorithm shows the emotion according to the "anger", "excited", "sadness", "frustration", "happiness", "neutral" emotions.
 
 # 6. REFERENCES 
 
