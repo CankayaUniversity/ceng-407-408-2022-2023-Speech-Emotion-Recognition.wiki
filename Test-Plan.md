@@ -764,7 +764,7 @@ three parts.
 
 
 
-## 8R EFERENCES
+## 8 EFERENCES
 
   [1]CENG407_GroupXX_SRS_V1.0, December, 2022
 
