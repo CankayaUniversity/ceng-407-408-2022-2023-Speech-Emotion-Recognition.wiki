@@ -167,12 +167,7 @@ accent, and speaking style can affect perceived emotion in speech.
 
   ## 2.2 Technologies Used
 
-This software will communicate with Python to handle image, audio and
-text processing. Machine learning algorithms, artificial neural networks
-will be used to train the model. Librosa, a Python package for music and
-audio analysis, will also be used. Java Script and React will be used
-for the design. This software can run on Microsoft Windows, Linux and
-macOS.
+This software will communicate with Python to handle image, audio and text processing. Machine learning algorithms, artificial neural networks will be used to train the model. Librosa, a Python package for music and audio analysis, will also be used. Google Speech Recognition, designed by Google, will be used to translate voice to text. Java Script and React will be used for the design. This software can run on Microsoft Windows, Linux and macOS.
 
   ## 2.3 Design Summary
 
