@@ -21,5 +21,6 @@ Welcome to the ceng-407-408-2022-2023-Speech-Emotion-Recognition wiki!
 * [Presentation_407](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Presentation_407)
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Test-Plan)
 * [Speech Emotion Recognition Report_408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/408-Project-Report#408-project-report)
+* [Presentation_408](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/blob/main/documents/Speech%20Emotion%20Recognition%20408%20Presantation.pdf)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/wiki/Project-Poster)
 * [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/blob/main/documents/2023-06-09%2022-52-25.mkv)
