@@ -239,7 +239,7 @@ create quality products in scheduled time
 We also kept the work done and the progress made at the scheduled times
 on a Project Work Plan table (Figure 1).
 
-![Ekran görüntüsü 2023-06-08 183458](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/08952eeb-31ac-4fff-917b-0987a908fd19)
+![Ekran görüntüsü 2023-06-11 142749](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/87164847/c3b5163e-d4cb-4884-8e45-3266e023a73a)
 
 > *Figure 1 Project Work Plan*
 
