@@ -1,3 +1,4 @@
+![Ekran görüntüsü 2023-06-11 142749](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/87164847/22dcb6da-6f95-4e2e-98b2-87b431f3bc92)
 
-![Ekran görüntüsü 2023-06-08 183458](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/assets/73305513/9b91d8a4-22d6-41d3-927a-40a2e3e1b0a0)
-[Work.Plan._SER.xlsx](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/files/11690299/Work.Plan._SER.xlsx)
+[Work.Plan._SER.xlsx](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Speech-Emotion-Recognition/files/11714462/Work.Plan._SER.xlsx)
+
